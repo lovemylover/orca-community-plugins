@@ -2624,6 +2624,12 @@
     "repository": "flumpiey/log-viewer-for-orca",
     "firstSeen": "2026-12-10T13:44:36.659Z"
   },
+  "flumpiey.nx-runner": {
+    "repoId": 1504889620,
+    "ownerId": 15123171,
+    "repository": "flumpiey/nx-runner-for-orca",
+    "firstSeen": "2026-12-20T22:42:35.712Z"
+  },
   "flux-ai-agent.fluxcut": {
     "repoId": 1442396415,
     "ownerId": 252822752,

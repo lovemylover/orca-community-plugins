@@ -8903,6 +8903,12 @@
     "repoId": 1491352972,
     "firstSeen": "2026-12-10T15:08:43.138Z"
   },
+  "flumpiey.nx-runner@0.1.0": {
+    "commit": "8e624da18cc945f52f10b96fd439ebcad90d1337",
+    "contentHash": "9bca7f957642cef2e1f11007de141b79af24d7c068a3acb1c6a7bc416d5f7299",
+    "repoId": 1504889620,
+    "firstSeen": "2026-12-20T22:42:35.712Z"
+  },
   "flux-ai-agent.fluxcut@1.46.2": {
     "commit": "a3f7a2a011b1d81e85c3f80591dd50a08012b43e",
     "contentHash": "da7d88a0e0a921458409edd13891b24090656868c50515ddc00ac1bd82cb5f43",
@@ -19018,6 +19024,12 @@
     "contentHash": "83bf4f33b401849046f0f75c91170184fa5ddeab24961608da0da8fbdb6d1862",
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T22:17:19.544Z"
+  },
+  "octavioserpe.pr-review@0.4.1": {
+    "commit": "4bd9d6151f64c5df25fc31e54bac28b6f252c28e",
+    "contentHash": "d90ae6132c690b26dfd63f3a4922901809611f923ba19fbab23edbd0732c931a",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T22:42:35.712Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
