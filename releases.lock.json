@@ -19013,6 +19013,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T21:44:05.583Z"
   },
+  "octavioserpe.pr-review@0.3.2": {
+    "commit": "bfb117fb3381ae5ea963d4830baaa215e4ec64d6",
+    "contentHash": "83bf4f33b401849046f0f75c91170184fa5ddeab24961608da0da8fbdb6d1862",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-20T22:17:19.544Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -24346,6 +24352,12 @@
     "contentHash": "197de32682bf4ae57d0d40ac4f1014b81fbd00f5a8d5a553aa4c82beef834fdc",
     "repoId": 1504578516,
     "firstSeen": "2026-12-20T21:08:08.153Z"
+  },
+  "tiagogclemente.agent-ulanzi@1.3.0": {
+    "commit": "71da6d8fa671b7b11334f10396dfc0a250d55e0b",
+    "contentHash": "e83a1955b47dd1200443c66cf20af989f663b3204c0af6f5f3935cf556c98d3a",
+    "repoId": 1504578516,
+    "firstSeen": "2026-12-20T22:17:19.544Z"
   },
   "tienne.git-logs@0.1.1": {
     "commit": "7376e52be94e0bd512906ffbc4f1f926111590c7",
