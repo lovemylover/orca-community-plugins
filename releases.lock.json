@@ -19265,6 +19265,12 @@
     "repoId": 1496308183,
     "firstSeen": "2026-12-20T01:42:34.340Z"
   },
+  "ohthanasak.thai-language-pack@0.1.11": {
+    "commit": "2a1f47158595fa05feafe11557fcb78cdae211f9",
+    "contentHash": "698edfe896b1ad9c378e706e8f7a020c7bad597582cf444add532e3b751b9558",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-21T03:42:49.320Z"
+  },
   "ohthanasak.thai-language-pack@0.1.2": {
     "commit": "80125c317f5ad4c1f5ab116b069f5bdd8efc40bf",
     "contentHash": "4c4140a060b9c306cb77e6fc8820cd577d01edc284e59efdbca7f466d6614918",
@@ -21994,6 +22000,12 @@
     "contentHash": "ec00d369bc9ada8435d8b3ee3445b714a7851fad87121921e0c28d6c8ec1748c",
     "repoId": 1446721393,
     "firstSeen": "2026-12-14T07:51:40.451Z"
+  },
+  "satangbudsai.git-control@0.17.2": {
+    "commit": "64d11dab544f524502ecf741cf086802f9756aec",
+    "contentHash": "79079bfe456b6921373b043f951b9ac5214497f63308df3971a66141613fca61",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-21T03:42:49.320Z"
   },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
@@ -26188,6 +26200,12 @@
     "contentHash": "2bcfe5dea3801f234782b620294a547e5c5a292743e6e5a99b9749238f5a05c7",
     "repoId": 1453595219,
     "firstSeen": "2026-12-15T04:22:11.678Z"
+  },
+  "wilsonliu123.token-pulse@0.3.2": {
+    "commit": "6ade17f6627aa377b2568ef1b52bcfc1d73acd2a",
+    "contentHash": "1e6880873973fcc33e54db4e09ae72fd18741a4f3191b3584fc008ad4dad41a6",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-21T03:42:49.320Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
