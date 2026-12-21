@@ -1367,6 +1367,12 @@
     "repoId": 1496501365,
     "firstSeen": "2026-12-21T19:42:31.273Z"
   },
+  "aleksei-reznichenko.openspec-logbook@0.3.0": {
+    "commit": "e0479ab43b22fbdf7e4303b8909cdb9786806322",
+    "contentHash": "b3e1d10990073b4c3d0a46ff48d1a3e99efe7aad656130d690deb6c68ab546f7",
+    "repoId": 1496501365,
+    "firstSeen": "2026-12-21T21:42:24.603Z"
+  },
   "alexander-64.agent-pipeline@0.1.0": {
     "commit": "eb849e5ead780624f58627ea861f7b2fee112745",
     "contentHash": "3e54f49de622abced9f107794e3758b15b9e7723a169f197f364ec6cf7f0aa6f",
@@ -14152,6 +14158,12 @@
     "contentHash": "ac49d475f381b65a886911473c33636127241761a9292fa4ade6e5ce172a8611",
     "repoId": 1488772597,
     "firstSeen": "2026-12-15T14:21:33.536Z"
+  },
+  "leandroruel.ifood@0.1.0": {
+    "commit": "676e6f8dc151040647798f927662a724c314a68f",
+    "contentHash": "66e8e71d1a444a1f504fe5f86d8edad546d9d40434298198be61beb3084cd832",
+    "repoId": 1506234590,
+    "firstSeen": "2026-12-21T21:42:24.603Z"
   },
   "leekh4232.hossam-orcaboard@0.4.0": {
     "commit": "ad4fcf32df5395db6b0dc06e9f703293678aa6e2",
@@ -28396,6 +28408,12 @@
     "contentHash": "83e6c013c4ffa1cefd21ba81825876f9af6bf40f1c2aec573c36e30a87be3bd6",
     "repoId": 1490958748,
     "firstSeen": "2026-12-20T21:44:05.583Z"
+  },
+  "yohangwak.quick-prompts@1.0.8": {
+    "commit": "0c75335db2ae0c04488d4bb447b63fda1bf73666",
+    "contentHash": "b8848465f212806e8ba0dc7b4a32e7ed51b750009e7c07a74636b42a594198e7",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-21T21:42:24.603Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",

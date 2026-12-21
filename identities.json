@@ -4490,6 +4490,12 @@
     "repository": "lciop123/orca-turn-metrics",
     "firstSeen": "2026-12-08T18:07:52.022Z"
   },
+  "leandroruel.ifood": {
+    "repoId": 1506234590,
+    "ownerId": 2836002,
+    "repository": "leandroruel/orca-ifood-plugin",
+    "firstSeen": "2026-12-21T21:42:24.603Z"
+  },
   "leekh4232.hossam-orcaboard": {
     "repoId": 1496075477,
     "ownerId": 22161986,
