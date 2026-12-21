@@ -12689,6 +12689,12 @@
     "repoId": 1504009899,
     "firstSeen": "2026-12-20T09:09:05.147Z"
   },
+  "jrbaggins.orc-session-dashboard@0.1.1": {
+    "commit": "a52b59274525d020cad5481cd9a3a27601a7a0c4",
+    "contentHash": "6b6c8ec1b5ead6b3ddd3989984292fde23190a513ebe956be3d70b556f3f9bcb",
+    "repoId": 1504009899,
+    "firstSeen": "2026-12-21T04:42:24.464Z"
+  },
   "juancristobalmm.smart-host-session-tree@1.0.0": {
     "commit": "c93cf7c833f81714f1e1d29c1738e3bad7578f79",
     "contentHash": "e07f4a35c18f6e15fb1ecc6dbc136d7c87cd9fd9a8708bf48f8c7c15def206b4",
@@ -14788,6 +14794,12 @@
     "contentHash": "abe8dcb52fbedd4bf0857aae6080bb34fcd304f03a02035c2b01e7a34504b620",
     "repoId": 1486764824,
     "firstSeen": "2026-12-07T14:42:53.436Z"
+  },
+  "longnm2704.vietnamese@1.10.0": {
+    "commit": "3a3971f2840d90f664710647086e3102d5421b71",
+    "contentHash": "88ecfe50769543b3d6758b4f5ad63d17d1425733018f779466407b34acfa5e0c",
+    "repoId": 1486764824,
+    "firstSeen": "2026-12-21T04:42:24.464Z"
   },
   "longnm2704.vietnamese@1.2.0": {
     "commit": "ac7f73020f93134e9a17589e9f55e5c00000eed6",
@@ -25150,6 +25162,12 @@
     "contentHash": "244f698b5d1312fb412e568701e50386fbcb19bf66b38732f1fe2119a09aeaca",
     "repoId": 1504129813,
     "firstSeen": "2026-12-21T01:47:54.726Z"
+  },
+  "uvien.feishu-desk@0.9.1": {
+    "commit": "9d8f9cce123322f3b05cb633f4bc1902b0311123",
+    "contentHash": "0c13a2a9e9163ce01d0b0fc2ee86b9eb7fe52f46f03f574c2ede5bf17b45f499",
+    "repoId": 1504129813,
+    "firstSeen": "2026-12-21T04:42:24.464Z"
   },
   "v-jimit.linear-releases@0.2.1": {
     "commit": "ab6e543cc4433c727cb7e5fdeb24eda7e7560c7b",
