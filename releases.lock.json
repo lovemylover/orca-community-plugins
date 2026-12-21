@@ -13307,6 +13307,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-21T12:25:37.241Z"
   },
+  "katsuotz.workspace-changes@0.5.0": {
+    "commit": "399811e1d8e523016dae0fd2840c382947725181",
+    "contentHash": "05db57f4238cbbc7a9a30b78f914cd3fcccd79e875019da1b7cfa6ebad035dcf",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-21T13:18:24.987Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -20158,6 +20164,12 @@
     "contentHash": "ddc2e4a1e0312ba609c78e13df830b3826eccf16f960110e0867fda1b10fee50",
     "repoId": 1502433189,
     "firstSeen": "2026-12-20T19:09:24.324Z"
+  },
+  "outishell.session-kanban@0.1.2": {
+    "commit": "2288e02babb10911e093c278e7c5921ba0b1222e",
+    "contentHash": "967e362b2d0241b7464681796142f9a56edaca4c61780f65bd0494e5ceeb5f92",
+    "repoId": 1502433189,
+    "firstSeen": "2026-12-21T13:18:24.987Z"
   },
   "oya-browser.oya-browser@0.1.0": {
     "commit": "a204ed82f647d76323507044f70fe186e6688479",
