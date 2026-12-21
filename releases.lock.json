@@ -983,6 +983,12 @@
     "repoId": 1484884909,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agimaulana.acp-bridge@0.2.1": {
+    "commit": "1d64eef8bbc98499231aed09db618867a7f6b7b3",
+    "contentHash": "1d2798b84a94014cb977428900acaa833813e8debd19e16dd6aefd4ca5329e40",
+    "repoId": 1505730506,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
   "agimaulana.compose-preview@0.1.1": {
     "commit": "699cf3c4f4328bd715ac97d16b59ed808c8caa7d",
     "contentHash": "b640534501e7fa28a716af1289f762beb5cc97cc7b090cee7d4160aeaa00bffb",
@@ -9479,6 +9485,12 @@
     "repoId": 1505577568,
     "firstSeen": "2026-12-21T12:08:53.715Z"
   },
+  "gdelco.kanvas@1.0.1": {
+    "commit": "be409dfdcdb3f529924d80b24a1377c56a1d0b93",
+    "contentHash": "648aa18ca39e63742a979c2c5575579a55ba5b097dfbf3823dc3d1d075088354",
+    "repoId": 1505577568,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
   "gdulamat.ork-db@0.6.0": {
     "commit": "ed3573e5faeada9883f416bb651a82ccbbd0647c",
     "contentHash": "8e291e904a4a620f3e07b55aac1dc8ba3e7e17885fc1f15cf2d489b933e33ac9",
@@ -13265,6 +13277,12 @@
     "repoId": 1496707618,
     "firstSeen": "2026-12-14T18:47:08.942Z"
   },
+  "kaito4681.open-in-vscode@0.1.6": {
+    "commit": "bc14ca48a50d6db73c2cd35eae1bfb03e91d57d1",
+    "contentHash": "c771e31c656e8a4e5cdfb3a6e983fcb1c00a7f5e989373dc7f02b4b18991abe1",
+    "repoId": 1496707618,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
   "kakashisenpai-hi.macbook-antigravity-meter@1.0.2": {
     "commit": "53aed80b06f0c7df80b870251d57c82b9bf9fe8c",
     "contentHash": "30ec538feb91ea406034d0b6676824cec3a874ca3bcb86a6ac9e6a7a1cc4046a",
@@ -13360,6 +13378,12 @@
     "contentHash": "146adb99d756bb73facd70bdaa853499798c1e5851575493e4e6537282fec01d",
     "repoId": 1505008647,
     "firstSeen": "2026-12-21T01:47:54.726Z"
+  },
+  "karnaughk.sage-morandi-theme@0.2.0": {
+    "commit": "1d8c6ce63be7a0d2b53bf95b4c02b45ab5b0f14f",
+    "contentHash": "307bb6e63f2ad0724006af208cb834e6d0f2c37d04be5fa659cdfbfb0a603508",
+    "repoId": 1505008647,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
   },
   "katsuotz.workspace-changes@0.4.0": {
     "commit": "a9890b4be35317544319e9bf304701b8ff7423df",
@@ -20255,6 +20279,12 @@
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T13:07:17.498Z"
   },
+  "otherwow.bot-attendance@1.4.5": {
+    "commit": "25252cad9770c63e409c06013aee563db1a1fbc2",
+    "contentHash": "185bddf27661bd20a6af660313f10ebc5248d40b1927978291467cbd2ddaca79",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
     "contentHash": "d6840ef3b3cc41aca36c0658748131f6f44647676e7871eba49e865a8ce3d03d",
@@ -26440,6 +26470,12 @@
     "contentHash": "0fc3a61d3ec87f7f643aaf0450b509dfa2116abded156158f23592e079eda5be",
     "repoId": 1498921703,
     "firstSeen": "2026-12-21T06:52:53.191Z"
+  },
+  "wallowbear.pixel-office@0.2.18": {
+    "commit": "2b59c7c2f720483ccb90d133c33f851407c76983",
+    "contentHash": "a17e56b02d12a3b437aa70f6693b578d57c2055a8b3241001083faccd5912844",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-21T16:17:01.307Z"
   },
   "wallowbear.pixel-office@0.2.2": {
     "commit": "1dbeb294277a6ad716d2ad3d2c4b32041fdb3e60",

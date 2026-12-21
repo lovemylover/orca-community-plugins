@@ -281,6 +281,12 @@
     "repository": "agentguard-run/agentguard-orca",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "agimaulana.acp-bridge": {
+    "repoId": 1505730506,
+    "ownerId": 8645266,
+    "repository": "AgiMaulana/orca-acp-brige",
+    "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
   "agimaulana.compose-preview": {
     "repoId": 1502213565,
     "ownerId": 8645266,
