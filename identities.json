@@ -2876,6 +2876,12 @@
     "repository": "Geromendez135/orca-pr-review",
     "firstSeen": "2026-11-12T16:40:37.534Z"
   },
+  "ghlcode.nvidia-gpu-scope": {
+    "repoId": 1505435079,
+    "ownerId": 186989810,
+    "repository": "ghlcode/nvidia-gpu-scope-orca",
+    "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
   "ghoulghoulgo.muse-chat": {
     "repoId": 1480282801,
     "ownerId": 45753560,
@@ -3955,6 +3961,12 @@
     "ownerId": 94118879,
     "repository": "jiangwanyutao/orca-claude-theme",
     "firstSeen": "2026-11-09T04:18:32.114Z"
+  },
+  "jianhongsheng.bot-team-dashboard": {
+    "repoId": 1505457023,
+    "ownerId": 29323969,
+    "repository": "JIANHONGSHENG/orca-bot-office",
+    "firstSeen": "2026-12-21T10:10:45.835Z"
   },
   "jiaonang.zh-cn": {
     "repoId": 1471399608,
@@ -8137,6 +8149,12 @@
     "ownerId": 8830451,
     "repository": "yoshhiide/orca-plugin-session-board",
     "firstSeen": "2026-11-27T00:54:03.791Z"
+  },
+  "ysydhc.multi-repo-diff": {
+    "repoId": 1505442674,
+    "ownerId": 16527809,
+    "repository": "ysydhc/multi-repo-diff",
+    "firstSeen": "2026-12-21T10:10:45.835Z"
   },
   "yubinfengjjd.roundtable": {
     "repoId": 1457446376,
