@@ -4127,6 +4127,12 @@
     "repoId": 1493009418,
     "firstSeen": "2026-12-11T18:44:49.389Z"
   },
+  "catinsides.volcengine-coding-plan@0.3.0": {
+    "commit": "06faebd02d6681ee9587d7c0e6acf6a6ceb7350d",
+    "contentHash": "07fded82eb7bcca7112e28fb64c8161ec4a95205e264e5695ff7903ba9b55446",
+    "repoId": 1505405007,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
   "cattfan.enhance-prompt@1.2.0": {
     "commit": "c2327f02bcd5a259552b0396496c3214ff509afe",
     "contentHash": "e5b85ce966456c4802a5a553cc43d2565e26d4a26abcaf0c4c12f4d100fffa0c",
@@ -6610,6 +6616,12 @@
     "contentHash": "e47a88481bef9df96976ebb3a31ca54cb6eb841af57d4961309f1180e876ac2c",
     "repoId": 1494279682,
     "firstSeen": "2026-12-18T03:09:08.280Z"
+  },
+  "deaglepc.pulse-monitor@1.7.0": {
+    "commit": "832194fbcda04b8cc230ac5a15b162493fec1303",
+    "contentHash": "e269934ec350432605b965ab28a0abfd642fd0af95fecb5047d11c15f9283022",
+    "repoId": 1494279682,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
   },
   "deaglepc.telegram-bridge@0.1.0": {
     "commit": "1009fff713961fe53b28640f96774e34b8f854c4",
@@ -10355,6 +10367,12 @@
     "repoId": 1471693154,
     "firstSeen": "2026-12-04T11:18:03.707Z"
   },
+  "haofeng0705.dingtalk-chat@0.1.0": {
+    "commit": "7c6d08eae9406d32d781987ca192d013d78206e6",
+    "contentHash": "278d5542c69bc7d600d5485e171c92598e90a6a21eb77b3122cbd1e915135838",
+    "repoId": 1505412609,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
   "harlan1012.milestone-timeline@0.5.4": {
     "commit": "4b1ad0004670756cbeac06e4534a13f604c64517",
     "contentHash": "7a7610fad8d86d5b4c67bb28d4f5d09af5d0928ad67537cfabf2960211acf116",
@@ -13984,6 +14002,12 @@
     "contentHash": "4fbaf8ec575b27b9a5cdc4b6aaa787a7892ef013e9d39720fcbfdf1ac2dfce12",
     "repoId": 1496075477,
     "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.36": {
+    "commit": "4ec477a52e4e904e22a039e0ff8c092ba2208345",
+    "contentHash": "cdce0a0affdee31a6728dcd8f344b801dc6f0347a9eded2e9d7cc76aaab8769e",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -22787,6 +22811,12 @@
     "repoId": 1500770450,
     "firstSeen": "2026-12-20T09:09:05.147Z"
   },
+  "sergionius.flutter-toolkit@1.3.1": {
+    "commit": "68a04fe5269ae9db0bedd20af2a53ede42e8efaa",
+    "contentHash": "e5ddd04dbaacfccd0b93fc15a8980e9ed241149ba1d6be3403317614d32f6b12",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
     "contentHash": "f152094757185144424f802ac2e1b61abe627685d78db17c91c313f523468865",
@@ -24712,6 +24742,12 @@
     "contentHash": "da1c7d69a4abc3ae3b0200f34615909352cec9164c1882a019803ef265847f09",
     "repoId": 1505390489,
     "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
+  "thegram-one.thegram@5.19.1": {
+    "commit": "3d1247a57bb6b735c4bdff3761dd1c2e01616fd9",
+    "contentHash": "5ea5dfc5ad6254f0026de7899a1fb289bc5014860e56f9032b27fae7e235029d",
+    "repoId": 1505390489,
+    "firstSeen": "2026-12-21T09:42:44.748Z"
   },
   "themountaintree.agy-codex-powertools@0.1.0": {
     "commit": "0772e9c04c9ea1402c84e88bf78cf1d56967898c",

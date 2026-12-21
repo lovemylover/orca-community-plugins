@@ -1265,6 +1265,12 @@
     "repository": "catalinatCore/orca-bot-tabs",
     "firstSeen": "2026-12-11T18:23:13.402Z"
   },
+  "catinsides.volcengine-coding-plan": {
+    "repoId": 1505405007,
+    "ownerId": 19249169,
+    "repository": "Catinsides/volcengine-coding-plan",
+    "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
   "cattfan.enhance-prompt": {
     "repoId": 1450002101,
     "ownerId": 128306749,
@@ -3121,6 +3127,12 @@
     "ownerId": 20701109,
     "repository": "hanyscz/orca-deepseek-credit",
     "firstSeen": "2026-11-25T12:24:35.681Z"
+  },
+  "haofeng0705.dingtalk-chat": {
+    "repoId": 1505412609,
+    "ownerId": 30925823,
+    "repository": "haofeng0705/orca-dingtalk-chat",
+    "firstSeen": "2026-12-21T09:42:44.748Z"
   },
   "harlan1012.milestone-timeline": {
     "repoId": 1501377708,
