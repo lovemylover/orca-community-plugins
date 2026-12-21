@@ -6701,6 +6701,12 @@
     "repoId": 1494279682,
     "firstSeen": "2026-12-21T09:42:44.748Z"
   },
+  "deaglepc.pulse-monitor@1.7.1": {
+    "commit": "a8d318fa858125debdee77165e1b6eb20b5f05ae",
+    "contentHash": "4857bf8e458a11d99ef2a5e552cc390c6cad6b13c7621e30747a1173dc597e53",
+    "repoId": 1494279682,
+    "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
   "deaglepc.telegram-bridge@0.1.0": {
     "commit": "1009fff713961fe53b28640f96774e34b8f854c4",
     "contentHash": "1438c0aa092401ba585cc60bc97590d4b60f23a93b8476958900b3df3fd04e88",
@@ -10055,6 +10061,12 @@
     "repoId": 1502893590,
     "firstSeen": "2026-12-19T05:42:21.834Z"
   },
+  "granken.feedbook@0.1.1": {
+    "commit": "dee7d9bcdb539762d11f75f19a0168acb7277246",
+    "contentHash": "af5f9b001bd6f207b782d267f7313f72652801777885f8db62fffbb4580a89d1",
+    "repoId": 1502893590,
+    "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
   "grblank.tds@0.1.0": {
     "commit": "c368716fb34231fa6a2b769348946b72b55b8159",
     "contentHash": "13e7e6059312037667bcadf909960c0a3bd0714cd709722b3df08cad714a65d5",
@@ -13283,6 +13295,12 @@
     "repoId": 1496707618,
     "firstSeen": "2026-12-21T16:17:01.307Z"
   },
+  "kaito4681.open-in-vscode@0.1.7": {
+    "commit": "d44cf0ac709ee773cb97ad94591dbb0e5c5453cb",
+    "contentHash": "5c6117cbf28bd8e7a2cd97adf4c5c6a2767a5793f66e313fd84d6d3baf0eaa1d",
+    "repoId": 1496707618,
+    "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
   "kakashisenpai-hi.macbook-antigravity-meter@1.0.2": {
     "commit": "53aed80b06f0c7df80b870251d57c82b9bf9fe8c",
     "contentHash": "30ec538feb91ea406034d0b6676824cec3a874ca3bcb86a6ac9e6a7a1cc4046a",
@@ -15700,6 +15718,12 @@
     "contentHash": "044241f4b97e1d99f07466eb1d0852c8932c67d056ac81628c288bf40cc7b304",
     "repoId": 1503727398,
     "firstSeen": "2026-12-21T15:42:38.644Z"
+  },
+  "lyh20073.intelligent-ui@4.6.1": {
+    "commit": "fe0b06bf5ff1abb8ed2056b711ecf5b49d11ed40",
+    "contentHash": "62683934ebfeb89136f0d9743878edb90ea314a584d3db93a8ef47b19fb014a4",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-21T16:44:16.792Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -20284,6 +20308,12 @@
     "contentHash": "185bddf27661bd20a6af660313f10ebc5248d40b1927978291467cbd2ddaca79",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T16:17:01.307Z"
+  },
+  "otherwow.bot-attendance@1.4.6": {
+    "commit": "66e3dba268ca32f0f80e84aed168d8ec726eaeff",
+    "contentHash": "e731f48224e6e99af510f81f973b1f22d88d1ff050696806d54828be81e2128b",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T16:44:16.792Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
