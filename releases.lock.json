@@ -4433,6 +4433,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-21T17:42:57.459Z"
   },
+  "cedarloom.cedarloom@0.13.0": {
+    "commit": "d7a2259e87b3d2665adc914fd1760206fac9647c",
+    "contentHash": "76727b6fd43bad48f38f14bcac083dfcb2c7fa6fcf218c907c63b591cf537fd7",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-21T22:18:33.968Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
@@ -8399,6 +8405,12 @@
     "repoId": 1464648239,
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "eszetael.polski@1.4.317": {
+    "commit": "05039aba2ed77c7cf8527e21e157bafe95d9666f",
+    "contentHash": "c8affd9a023f340d274020c2beceab8fd2958e284ad6baaf177b5cd0834519bd",
+    "repoId": 1464648239,
+    "firstSeen": "2026-12-21T22:18:33.968Z"
+  },
   "etheranl.reviewdock@1.4.2": {
     "commit": "2c82336a333130cb1bfb54780e5084ed01601518",
     "contentHash": "93eccc66ef9c4899448348d580944993a4690b451115f42bcf8447d30c1a68c8",
@@ -11615,11 +11627,23 @@
     "repoId": 1465869478,
     "firstSeen": "2026-12-19T11:09:48.489Z"
   },
+  "icacerescai.b-side@2.8.2": {
+    "commit": "abc3643bf05e6d35a09b07a97c131a6e71894b6c",
+    "contentHash": "1f4087d4aced04ebd4391b501c3fb132dfa1740f78f54cd6ab117fa16d15996d",
+    "repoId": 1465869478,
+    "firstSeen": "2026-12-21T22:18:33.968Z"
+  },
   "icacerescai.pixtuoid-office@3.0.1": {
     "commit": "ade28bcf0e8c5d2de102acf068a764f3df7ddd9a",
     "contentHash": "2beeb35c868438f8ada71822bad5e8b6a09438d8313cce67b9937712b45b7aa4",
     "repoId": 1463948053,
     "firstSeen": "2026-12-19T11:09:48.489Z"
+  },
+  "icacerescai.pixtuoid-office@3.0.2": {
+    "commit": "a652c44b231fb972afa3730db4150c4dcc74ba87",
+    "contentHash": "9eb740edb517dff0f6771777b2d8bcd86ec89b5cbd57d9894695c03403e738e6",
+    "repoId": 1463948053,
+    "firstSeen": "2026-12-21T22:18:33.968Z"
   },
   "icacerescai.walkie@1.3.1": {
     "commit": "e3c5ad4e79f3a7c0432e9b85f38a497e91ea548e",
