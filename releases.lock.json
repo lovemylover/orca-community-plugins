@@ -4409,6 +4409,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-21T15:42:38.644Z"
   },
+  "cedarloom.cedarloom@0.12.0": {
+    "commit": "9729531d9772d20f9371d789c700e169faa38274",
+    "contentHash": "d0bcfe09afafdf9c7253502c7ff281e03a264248ac9218b8592f2c27ca16931a",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-21T17:42:57.459Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
@@ -4475,6 +4481,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-18T20:28:23.700Z"
   },
+  "cedarloom.cswap@0.8.0": {
+    "commit": "adc0b5952f02ea66de2e040e8cb37ddbb42c9aa6",
+    "contentHash": "a3902af582b3c4a73a4d048c7f806e9f0a37a14eaf4e992fea2a1ef3ce7def79",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-21T17:42:57.459Z"
+  },
   "cedarloom.ponytail@0.3.4": {
     "commit": "dda1db2f59f10187e979e1845f17fae4ade90783",
     "contentHash": "70546d9316c1e6642e6b7166bf74bf65c501dfd837e2e6517193fb8553cd18cd",
@@ -4492,6 +4504,12 @@
     "contentHash": "2cf951096084e1d7ebbe7db608e9a32c9d598d433f1239a2b9680689c52a6d5d",
     "repoId": 1477892506,
     "firstSeen": "2026-12-21T15:42:38.644Z"
+  },
+  "cedarloom.ponytail@0.5.0": {
+    "commit": "e41f7764132c07b50777159238cb7d8cae8ec3ff",
+    "contentHash": "d80c0de574e1e6cc9985bb28758d2764bf6492ee9c06701214a49530d705cc14",
+    "repoId": 1477892506,
+    "firstSeen": "2026-12-21T17:42:57.459Z"
   },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
