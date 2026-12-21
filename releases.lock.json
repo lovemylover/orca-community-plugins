@@ -1361,6 +1361,12 @@
     "repoId": 1467048081,
     "firstSeen": "2026-12-13T18:21:19.609Z"
   },
+  "aleksei-reznichenko.openspec-logbook@0.2.1": {
+    "commit": "f0c11077a3ae66b82f633adf47c6aa45f780ce6f",
+    "contentHash": "e29f71c26ee1a93ae1fca05e9a3436cda7560313773fcba5a06d05cda0d973a1",
+    "repoId": 1496501365,
+    "firstSeen": "2026-12-21T19:42:31.273Z"
+  },
   "alexander-64.agent-pipeline@0.1.0": {
     "commit": "eb849e5ead780624f58627ea861f7b2fee112745",
     "contentHash": "3e54f49de622abced9f107794e3758b15b9e7723a169f197f364ec6cf7f0aa6f",
@@ -10205,6 +10211,12 @@
     "repoId": 1506019342,
     "firstSeen": "2026-12-21T18:17:42.730Z"
   },
+  "guihirsch.bot-blobs@1.1.0": {
+    "commit": "13c3dadc30ae8fe78105b30deb65da0192df2189",
+    "contentHash": "bc36c8c1ee313a58bf0d702c8328aa6c69ef2e94745fc0344f5304e747ea6ab9",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-21T19:42:31.273Z"
+  },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
     "contentHash": "66517cc2890db5524903ce747c3ae04096f1ba94e8742d07192d0020bd25e3f3",
@@ -11266,6 +11278,12 @@
     "contentHash": "4f63b958986797c104ca67f884981b9899d10f117d5f8238a234c889ed654426",
     "repoId": 1501741176,
     "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
+  "hyperherox.fixly@0.16.0": {
+    "commit": "363b7aff83fc8818fb21cfdf11afa3d7c61cb7b3",
+    "contentHash": "e61e7c1c562dd9ff2f4f2074b28c709ff2bbc6c09e8d425469f49dc3e689472b",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-21T19:42:31.273Z"
   },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
@@ -20044,6 +20062,12 @@
     "contentHash": "32b8c901b479469ae39006bf0ee1c114bb92a35bb4fe9b4da54b8704a82f2c02",
     "repoId": 1473995815,
     "firstSeen": "2026-12-20T19:42:37.920Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.317": {
+    "commit": "43b8b32d36292e38bb3b8dbe2ece8c97cca7dcae",
+    "contentHash": "8eea410546fc012348cb01bc59bfc6cf373b11ab8df904e01afdda15ddff7434",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-21T19:42:31.273Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
