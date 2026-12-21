@@ -443,6 +443,12 @@
     "repoId": 1498732778,
     "firstSeen": "2026-12-21T05:17:49.438Z"
   },
+  "a97652216-oss.regia-beta@1.1.8": {
+    "commit": "384bd5bdf590f7630565013ee9f253823776ee68",
+    "contentHash": "5d8342cedda5544df2d2e2e2f1b03e1079d72bc503c12a35406e2e61e57d51de",
+    "repoId": 1498732778,
+    "firstSeen": "2026-12-21T05:42:58.612Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -13841,6 +13847,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-21T02:42:24.895Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.32": {
+    "commit": "761871502fd5b53249ed6a9ef690dc3680ba9281",
+    "contentHash": "866bc62fd4dde914174c292654b5f71bd170fe2a1579b73d4d07c74c29db5170",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-21T05:42:58.612Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -22925,6 +22937,12 @@
     "repoId": 1492253951,
     "firstSeen": "2026-12-20T17:08:47.794Z"
   },
+  "shienaz.quiver-todo@0.2.2": {
+    "commit": "f332c65c2bf6ad803f4948adfded7d229aa557d5",
+    "contentHash": "f02af7e3e298a1e9352838315f3626ed97a93d36dcf5879f89f4251852f06583",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-21T05:42:58.612Z"
+  },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
     "contentHash": "1688d26ac4f781e54f54e499fd38ea8e705334e9533b430a71f0ffabd0603a11",
@@ -26915,6 +26933,12 @@
     "repoId": 1498617152,
     "firstSeen": "2026-12-21T03:07:57.870Z"
   },
+  "xrchitron.berth@0.1.3": {
+    "commit": "e323477867ba4a7bd2f54578fad2c9653f8c16a9",
+    "contentHash": "3eee49f587b1efa098a95475d2bc18eb30f0879d076e203420156908beeb2c89",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-21T05:42:58.612Z"
+  },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
     "contentHash": "3968760d29a1b58ca801400e22f2e79a18f675fbf0458e8dfb0c222d72bb3eef",
@@ -28054,6 +28078,12 @@
     "contentHash": "dd625be26d174e89218f1f34fe587ce6204725eae646a6ebd8ac87c3a0b41860",
     "repoId": 1477330273,
     "firstSeen": "2026-12-12T09:10:04.386Z"
+  },
+  "zrishen.weixin-panel@0.1.1": {
+    "commit": "5e10adabbd4e3a8217ab9fa8453f2fead4eb7a55",
+    "contentHash": "8640a6f0d07824f5ef71df2fabbf65459d53f1890e976d34f2e161864added8d",
+    "repoId": 1505182929,
+    "firstSeen": "2026-12-21T05:42:58.612Z"
   },
   "zwbx.nextcode@0.1.1": {
     "commit": "01b5a7b6a7d748d062a73e1adf0a500b3c23305e",
