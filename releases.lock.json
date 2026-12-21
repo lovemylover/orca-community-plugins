@@ -10895,6 +10895,12 @@
     "repoId": 1502797232,
     "firstSeen": "2026-12-19T03:09:12.412Z"
   },
+  "hongweihao.wx-qq-bridge@1.0.1": {
+    "commit": "28286b2bf62de7d8cf1b72a79154f3e2e1e38164",
+    "contentHash": "4147297848675b1b06a6b1330b455088d75a8c0fb0e0939026959637359bdefd",
+    "repoId": 1502797232,
+    "firstSeen": "2026-12-21T14:43:10.250Z"
+  },
   "hoon25.pixel-office@1.0.0": {
     "commit": "0771ccb58641c50157107ba2d54f775d4b51b575",
     "contentHash": "f98c4b83c188a7c5b77d08372ccaa253ad55e95a9f365640ec3272db03f4b68d",
@@ -27760,6 +27766,12 @@
     "contentHash": "0deac25a244b34dad4ccfe9886bd56225931a5e99c09c01d7dd3e91f38b4f7aa",
     "repoId": 1488134976,
     "firstSeen": "2026-12-17T10:11:20.389Z"
+  },
+  "yakwu.feishu-bots@0.9.1": {
+    "commit": "0c2d11bbf702f65005204e510f8063ac01dc16a4",
+    "contentHash": "0781b2c9e5223537f819c60c2aca56650624610b4cc46ab984c47c464629d810",
+    "repoId": 1488134976,
+    "firstSeen": "2026-12-21T14:43:10.250Z"
   },
   "yanxz526.before-after-diff@1.1.0": {
     "commit": "1df30d1435a95ae58768ea20a2fc1d923023807d",
