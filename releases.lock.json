@@ -8039,6 +8039,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-21T15:42:38.644Z"
   },
+  "elourenco.legion@1.0.8": {
+    "commit": "7b39ed23fb1ca1e6c1755728f84cb856fa316b06",
+    "contentHash": "0f9a16fe97d72d6e64c303cf36b38f4d0eee038258e52fd485282bc911499eed",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T17:14:32.592Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -27562,6 +27568,12 @@
     "contentHash": "a34249a7abde4e977f3b3133e86ca0710a8ffa1be01167424a3e996e8d7691c6",
     "repoId": 1499615835,
     "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
+  "x7peeps.bot-world-cn@1.2.1": {
+    "commit": "c577081dc08ba1dcd4bb27c5417ba9904a16ada1",
+    "contentHash": "0fa517e99cd8e127f5e571ff0bb62e407d561cf31ae544b06075e56cc7342602",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-21T17:14:32.592Z"
   },
   "xbsheng.agentvault@0.1.1": {
     "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
