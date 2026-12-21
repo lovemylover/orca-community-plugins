@@ -6953,6 +6953,12 @@
     "repoId": 1450403143,
     "firstSeen": "2026-12-08T16:42:20.379Z"
   },
+  "digi-lab-io.coder-remote@0.1.0": {
+    "commit": "f1995434b1ecd660be574072c87e7345d4fd56a5",
+    "contentHash": "378d498f8e7aba32e5824aebfc022fc13521ffe0ae4975227ed7029d69c60cb0",
+    "repoId": 1506200818,
+    "firstSeen": "2026-12-21T22:08:26.338Z"
+  },
   "dimsedra.borderless-mono@0.1.6": {
     "commit": "1f0dc3eb4a194554b1a6cb5eecd316c3b5e2c500",
     "contentHash": "67817f39274fcb9e8fd948532d4329a5e2e9f4d02374c4ebf6c25e9c7592a13e",
@@ -8098,6 +8104,12 @@
     "contentHash": "0f9a16fe97d72d6e64c303cf36b38f4d0eee038258e52fd485282bc911499eed",
     "repoId": 1497977916,
     "firstSeen": "2026-12-21T17:14:32.592Z"
+  },
+  "elourenco.legion@1.0.9": {
+    "commit": "ceba5ae2fc8e05e292e6efe5608e3b52da6a885c",
+    "contentHash": "cf3706fecc45bef8b00a5755a997815139f9b03690fb6e5249cc91a40472dacd",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T22:08:26.338Z"
   },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
@@ -10174,6 +10186,12 @@
     "contentHash": "e062f59018c80abb9d9363d0267304a794f3d9a88f54fa250df58ace1ca4a4e3",
     "repoId": 1503134453,
     "firstSeen": "2026-12-19T20:42:30.861Z"
+  },
+  "gritsenkoandrey.mini-ide@1.0.0": {
+    "commit": "1419dc6dc3f2f37ef13bbe8c7e247b30d44b4260",
+    "contentHash": "77734643716aed33220f18e25c661760f1e984f64f24de03bd84806e3b4b822f",
+    "repoId": 1505361076,
+    "firstSeen": "2026-12-21T22:08:26.338Z"
   },
   "ground-box.devboxes@0.1.0": {
     "commit": "c3b6d0dcf25b03dfca48c9154df5e57985435b41",
