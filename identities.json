@@ -1865,6 +1865,12 @@
     "repository": "ddantran/orca-rails-syntax",
     "firstSeen": "2026-11-05T04:17:00.316Z"
   },
+  "ddki.mise": {
+    "repoId": 1504607369,
+    "ownerId": 15810728,
+    "repository": "ddki/orca-plugin-mise",
+    "firstSeen": "2026-12-21T18:17:42.730Z"
+  },
   "ddki.mobile": {
     "repoId": 1504610180,
     "ownerId": 15810728,
@@ -1900,6 +1906,12 @@
     "ownerId": 37633686,
     "repository": "DeaglePC/orca-christmas-aurora",
     "firstSeen": "2026-12-20T12:42:39.042Z"
+  },
+  "deaglepc.mindmap-studio": {
+    "repoId": 1506023030,
+    "ownerId": 37633686,
+    "repository": "DeaglePC/orca-mindmap",
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "deaglepc.pulse-monitor": {
     "repoId": 1494279682,
@@ -3025,6 +3037,12 @@
     "ownerId": 82693410,
     "repository": "gthjnk/orca-clickup-tasks",
     "firstSeen": "2026-11-21T07:43:03.629Z"
+  },
+  "guihirsch.bot-blobs": {
+    "repoId": 1506019342,
+    "ownerId": 121435005,
+    "repository": "guihirsch/orca-bot-blobs",
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "guilatrova.bot-kanban-board": {
     "repoId": 1472025846,
@@ -4951,6 +4969,12 @@
     "ownerId": 11231454,
     "repository": "mattguetta/orca-theme-superset-dark",
     "firstSeen": "2026-11-20T14:16:57.417Z"
+  },
+  "max-two.project-launcher": {
+    "repoId": 1505259435,
+    "ownerId": 21112335,
+    "repository": "max-two/orca-project-launcher",
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "maxfedorov.youtrack-for-orca": {
     "repoId": 1453789863,

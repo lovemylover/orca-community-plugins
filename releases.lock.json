@@ -6557,6 +6557,12 @@
     "repoId": 1443894440,
     "firstSeen": "2026-12-10T02:27:38.731Z"
   },
+  "ddki.mise@1.5.0": {
+    "commit": "c7c6eb0f995bddb5ba928459b6c784502e194e49",
+    "contentHash": "393b14a138c812bc1be2efb3d9424f42c0aaf9451583c18f811e6e0b06e58645",
+    "repoId": 1504607369,
+    "firstSeen": "2026-12-21T18:17:42.730Z"
+  },
   "ddki.mobile@1.0.1": {
     "commit": "37b464a1712fecc374777068adca17b2cbd3bb22",
     "contentHash": "7141ec4a7b94b4895700485341e5096bff39b4b0c547b684af9b4dc75a9a1282",
@@ -6700,6 +6706,12 @@
     "contentHash": "758d8021c0aaef7917e3d4bf68d07c7c02a25d5133873b83ff76d50efba0f34f",
     "repoId": 1504310009,
     "firstSeen": "2026-12-20T17:08:47.794Z"
+  },
+  "deaglepc.mindmap-studio@0.1.0": {
+    "commit": "2557a732aabdad14a10eb24222d5506cae75b334",
+    "contentHash": "be190a0954b35e43f064a46b7dfe992abdb582be2a48171f6c9eea6948147c64",
+    "repoId": 1506023030,
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "deaglepc.pulse-monitor@1.6.3": {
     "commit": "0dccc98fe81b1a7262520c83a70d9d887dd7b88e",
@@ -10174,6 +10186,12 @@
     "contentHash": "593aea06dafc8fb7ef238ecea7579abda6c93c9c292407d0d0329e7cced0c463",
     "repoId": 1466298954,
     "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "guihirsch.bot-blobs@1.0.0": {
+    "commit": "168d76b0d85a04277385263604bedaaf0ff8d021",
+    "contentHash": "096c87b13bfe44656543c294d1235df565f0f05b5ea9c6b517ba5627dfcba6bb",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
@@ -16769,6 +16787,12 @@
     "repoId": 1500640355,
     "firstSeen": "2026-12-17T14:09:22.286Z"
   },
+  "max-two.project-launcher@1.0.0": {
+    "commit": "6253278c2a7a7291e64e842180612062c6ede0b3",
+    "contentHash": "8fd722af7f56bcb240f60f928033d8488ecc3dca76098705cf4b12b4d3211493",
+    "repoId": 1505259435,
+    "firstSeen": "2026-12-21T18:17:42.730Z"
+  },
   "maxfedorov.youtrack-for-orca@0.1.0": {
     "commit": "052ad9a3900fe666a7fed86b313fbd383194fe4e",
     "contentHash": "ba13c6d1f16d61ad6a645a6cfa83bf611cddefb9dc9f74e08a189f94b982fcad",
@@ -20338,6 +20362,12 @@
     "contentHash": "e731f48224e6e99af510f81f973b1f22d88d1ff050696806d54828be81e2128b",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
+  "otherwow.bot-attendance@1.4.7": {
+    "commit": "69b04377688de3e0be8ba47257a2625fc9630396",
+    "contentHash": "0cd65dd282a96f4077640cbfa8bac0d4c89bb1e92dbdca93f1ea83184f7f2bbb",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T18:17:42.730Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
