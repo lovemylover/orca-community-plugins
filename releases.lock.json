@@ -9395,6 +9395,12 @@
     "repoId": 1488835878,
     "firstSeen": "2026-12-08T18:07:52.022Z"
   },
+  "gdelco.kanvas@1.0.0": {
+    "commit": "9e2301f575d8dee7dd345e63750f2a731764884b",
+    "contentHash": "cbe993df93b8522ee8a26012de2186b9e14937c9c5f55ed8d299f3b33aa319ab",
+    "repoId": 1505577568,
+    "firstSeen": "2026-12-21T12:08:53.715Z"
+  },
   "gdulamat.ork-db@0.6.0": {
     "commit": "ed3573e5faeada9883f416bb651a82ccbbd0647c",
     "contentHash": "8e291e904a4a620f3e07b55aac1dc8ba3e7e17885fc1f15cf2d489b933e33ac9",
@@ -11824,6 +11830,18 @@
     "contentHash": "5a6234e2ed18242a6f67612945772fc4377eec3fd3b11d6e322f8055a09c475d",
     "repoId": 1410848657,
     "firstSeen": "2026-12-01T00:53:04.149Z"
+  },
+  "inflow-digital.amc@0.1.0": {
+    "commit": "1c5fc0a8799a43ce16dd88775740158af0d1f090",
+    "contentHash": "02d931b84f4cb981284baf40d3c5be2ca1ae282ea851eed0ec67061f3cf84810",
+    "repoId": 1505582733,
+    "firstSeen": "2026-12-21T12:08:53.715Z"
+  },
+  "infstellar.qq-wechat-bridge@0.3.0": {
+    "commit": "38b76777f33bcf243398a6ce2be8e2a42f552f54",
+    "contentHash": "9973545aa26ea793d219ba3dd62c925592b032c823a8cf455da3ea191ac4b29b",
+    "repoId": 1504625225,
+    "firstSeen": "2026-12-21T12:08:53.715Z"
   },
   "injaytseng.dmind@0.1.0": {
     "commit": "7edfb8e8d62addda3d9fc5bd64dc76e846c2971a",
@@ -19996,6 +20014,12 @@
     "contentHash": "fa742867a3e9aa60c54c2a586e94575d25e2edfc37b18e345f1b978587887dfa",
     "repoId": 1448757961,
     "firstSeen": "2026-11-18T22:39:52.899Z"
+  },
+  "osferna.opencode-cost@0.3.0": {
+    "commit": "f300988728e7de4b7431ec420ba905656ef99b02",
+    "contentHash": "b5cb01d2b771ce81ff2d16c09bb235dad5f4e0c5bbcd9c1ed0a0b46a997b43ba",
+    "repoId": 1505591606,
+    "firstSeen": "2026-12-21T12:08:53.715Z"
   },
   "ossianravn.cache-expiry@0.1.0": {
     "commit": "7bc91dd25bd008cb4c3f0240f04d75c9427a26ba",
