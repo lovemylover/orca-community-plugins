@@ -6713,6 +6713,12 @@
     "repoId": 1506023030,
     "firstSeen": "2026-12-21T18:17:42.730Z"
   },
+  "deaglepc.mindmap-studio@0.1.1": {
+    "commit": "fc737245db80cae0b9810a77d6ac7bbe31d7cc31",
+    "contentHash": "0a3ca71380cae0a5117f2633ecc4c037d6dec29a0c25c115bd6194236b06f2f5",
+    "repoId": 1506023030,
+    "firstSeen": "2026-12-21T18:43:09.674Z"
+  },
   "deaglepc.pulse-monitor@1.6.3": {
     "commit": "0dccc98fe81b1a7262520c83a70d9d887dd7b88e",
     "contentHash": "c0cfedcba755cf48d060ffd25d6c8867ed7373512cb5eff1988fff8508a9b730",
