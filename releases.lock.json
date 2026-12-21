@@ -2465,6 +2465,12 @@
     "repoId": 1489849911,
     "firstSeen": "2026-12-16T14:16:36.594Z"
   },
+  "aprilvkuo.rsi-experiments-board@0.5.0": {
+    "commit": "41e25c53dde8380808244f65dfb5f065d26706df",
+    "contentHash": "71243f9490b5f43c7c00c4d009fefd59a1fc2651443590419ac0e74d2aa6cd65",
+    "repoId": 1489849911,
+    "firstSeen": "2026-12-21T12:43:27.452Z"
+  },
   "arieladasme.git-sync@0.1.1": {
     "commit": "8ca940ded25b10d422787bc87e5f04d7f9d8aa91",
     "contentHash": "815bab589d1ea7add585770fb27a74e7a53df2a47f397e4abe450424acaa91a8",
@@ -3184,6 +3190,12 @@
     "contentHash": "379b150716f84f7b2ce8625a31a5496f3a35ba8611121fc21f42ec35703a7cde",
     "repoId": 1496244741,
     "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
+  "bdjohnson72.orbit-panel@1.4.0": {
+    "commit": "85409d0a077ada77e0d62647ac625bd3311ffeff",
+    "contentHash": "af573fd1e799a486a2ee6e93278bcfe0af5aceee93afba75b98b4f8b1a27b5fb",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-21T12:43:27.452Z"
   },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
@@ -20110,6 +20122,12 @@
     "contentHash": "2ad6cda869f19f8e34db69b8681114aa270afd3e5ed632633a38976238bee544",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T10:42:46.964Z"
+  },
+  "otherwow.bot-attendance@1.4.3": {
+    "commit": "4457be9e7cc6190216f98823e68f877dfcbe7b71",
+    "contentHash": "5efb3fd7a580b8ff01bc69cd8d9e1b19df6dbe96174dbabe73f52f049a965bb2",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T12:43:27.452Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
