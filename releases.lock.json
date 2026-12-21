@@ -5273,6 +5273,12 @@
     "repoId": 1501511666,
     "firstSeen": "2026-12-18T06:08:25.192Z"
   },
+  "chuccv.agent-map@0.2.3": {
+    "commit": "4fc014c1af2be31660da516d41a3eacc5eef414d",
+    "contentHash": "d248bf3d940ad2ec388848cc043921e2d2c2531ece845fd7821300c1ed408be0",
+    "repoId": 1501511666,
+    "firstSeen": "2026-12-21T10:42:46.964Z"
+  },
   "chuccv.vietnamese@0.1.0": {
     "commit": "fbcbf1b9f0686e36a10e3a9c710c602cb4e6daa6",
     "contentHash": "5d7a32429e072f09b32bd930b3f88e717e04474e97ded9904f83dd2741c0aa17",
@@ -15131,6 +15137,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-20T21:44:05.583Z"
   },
+  "lucas-caribe.agent-kanban@0.12.0": {
+    "commit": "f956eff0bf3b9fcfd2c434269b967041d3a2ed31",
+    "contentHash": "75361d996d8275a0e2f4574c5773ab0eebc0ad0dd9282a42a151f7abc16765ee",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-21T10:42:46.964Z"
+  },
   "lucas-caribe.agent-kanban@0.4.0": {
     "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
     "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
@@ -20002,6 +20014,12 @@
     "contentHash": "c37eb98311597e0a117a9472534d3b472ef9144f19ada73c86b0100228afd3b6",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
+  "otherwow.bot-attendance@1.4.2": {
+    "commit": "92329b6889bdf6a9203a84c31dedb08006088ab7",
+    "contentHash": "2ad6cda869f19f8e34db69b8681114aa270afd3e5ed632633a38976238bee544",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T10:42:46.964Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
@@ -27322,6 +27340,12 @@
     "contentHash": "693e20de466e40e1b8878b996118390840dbf69de1dfdc02dccdf7ee95f867bd",
     "repoId": 1498617152,
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "xrchitron.berth@0.1.6": {
+    "commit": "7494b1021fbf43fce951f68697517c1f857316fa",
+    "contentHash": "46ddd53fa2459eb0eff263df62e2234c709a47bc463333061dee455eb1ea7633",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-21T10:42:46.964Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
