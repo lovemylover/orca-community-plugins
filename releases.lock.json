@@ -467,6 +467,12 @@
     "repoId": 1498732778,
     "firstSeen": "2026-12-21T06:52:53.191Z"
   },
+  "a97652216-oss.regia-beta@1.2.5": {
+    "commit": "883176ca75f658fa4c094276bf992964c61f6495",
+    "contentHash": "9dfcc56236e280afdc30c95d00c97c6c66359b18093939952c5d3ecad4a95d40",
+    "repoId": 1498732778,
+    "firstSeen": "2026-12-21T07:08:12.690Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -9071,6 +9077,12 @@
     "repoId": 1471124893,
     "firstSeen": "2026-12-17T11:42:14.392Z"
   },
+  "flylink-code.chat-gauge@0.4.6": {
+    "commit": "3ab47fb0cf3d20ee6af716700f52901520c419b3",
+    "contentHash": "4893ae65c8234d4845f4a00989c211fed9b470b661b442d3773351794593cc4e",
+    "repoId": 1471124893,
+    "firstSeen": "2026-12-21T07:08:12.690Z"
+  },
   "flymuxdotdev.moth-theme@1.0.0": {
     "commit": "58c5096e0a1d630b5ae8c85963f6bb154c29a2df",
     "contentHash": "19bc7420caed9bd5fa6d9b3befffeabf24db541264d57360037029f7549a6744",
@@ -15316,6 +15328,12 @@
     "contentHash": "1188219a92866ab0b2feb29d22557856e7fd82ac5f230200f2a9e0688fce31f1",
     "repoId": 1503727398,
     "firstSeen": "2026-12-20T21:44:05.583Z"
+  },
+  "lyh20073.intelligent-ui@4.5.1": {
+    "commit": "22eed1e58a0b83ac9a749cfc6c929095336ea389",
+    "contentHash": "598859a72ee52503ac9e3c42faf815d9bab1ad14abab371c862c17b17f951dab",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-21T07:08:12.690Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
