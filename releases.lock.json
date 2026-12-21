@@ -12977,6 +12977,12 @@
     "repoId": 1456562062,
     "firstSeen": "2026-11-29T00:40:29.545Z"
   },
+  "karnaughk.sage-morandi-theme@0.1.0": {
+    "commit": "546674740952437984310a8f3b811b2dda322d06",
+    "contentHash": "146adb99d756bb73facd70bdaa853499798c1e5851575493e4e6537282fec01d",
+    "repoId": 1505008647,
+    "firstSeen": "2026-12-21T01:47:54.726Z"
+  },
   "katsuotz.workspace-changes@0.4.0": {
     "commit": "a9890b4be35317544319e9bf304701b8ff7423df",
     "contentHash": "2cc21dc42a9ace6ed97275a5cef68c9f6222ff857bdb940041424b49fafca013",
@@ -15232,6 +15238,12 @@
     "contentHash": "7757a79eff5db2587d8f46c3ef4c9f0594857cdbc5a4dc5cd5b96f677d99ea72",
     "repoId": 1503915314,
     "firstSeen": "2026-12-21T00:38:58.004Z"
+  },
+  "mamertofabian.session-trails@0.1.4": {
+    "commit": "3c7c6146e8fbd95cb6036e94ec6c425794c0d72f",
+    "contentHash": "6211b018a4a3d87ac3a1fc2571771b008a5c912e8b5d2b3f0674a5fb301c19d9",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-21T01:47:54.726Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
@@ -25001,6 +25013,12 @@
     "repoId": 1504129813,
     "firstSeen": "2026-12-20T11:11:36.899Z"
   },
+  "uvien.feishu-desk@0.7.0": {
+    "commit": "914eb809b9d37bea8dc0f6a4e3ecdcbb5f8f4a35",
+    "contentHash": "244f698b5d1312fb412e568701e50386fbcb19bf66b38732f1fe2119a09aeaca",
+    "repoId": 1504129813,
+    "firstSeen": "2026-12-21T01:47:54.726Z"
+  },
   "v-jimit.linear-releases@0.2.1": {
     "commit": "ab6e543cc4433c727cb7e5fdeb24eda7e7560c7b",
     "contentHash": "c3fdae4e8ebef4f55c846af640231be3a67e5c4d5b794763f468dbb9baa98f3c",
@@ -25570,6 +25588,12 @@
     "contentHash": "7f9e3705749cbef9502938950dda77f232a967157cc791e8d9d36485f2cc2d6e",
     "repoId": 1498921703,
     "firstSeen": "2026-12-18T15:10:33.943Z"
+  },
+  "wallowbear.pixel-office@0.2.16": {
+    "commit": "37a278dfad11fcefbe06d68f17d188a2476727df",
+    "contentHash": "22f9025eabcd285bb38046910c634e9f5b67744eaf9c0a5a14833d267b52e897",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-21T01:47:54.726Z"
   },
   "wallowbear.pixel-office@0.2.2": {
     "commit": "1dbeb294277a6ad716d2ad3d2c4b32041fdb3e60",
