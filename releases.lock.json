@@ -11723,6 +11723,12 @@
     "repoId": 1493332040,
     "firstSeen": "2026-12-20T16:22:10.313Z"
   },
+  "iret77.sftp-commander@0.9.2": {
+    "commit": "1646f5d1f294c0dc586602841963f1015e7c7d06",
+    "contentHash": "3377d7ca14acc11e8043322715c6ce6db1b4713ef608f8b524e0e6b78cf3723a",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-21T00:09:11.245Z"
+  },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
     "contentHash": "378312c8197d391a834f1e925a5c23b37711d3467695844b255d6ca874cccace",
@@ -26314,6 +26320,12 @@
     "contentHash": "05bb28a5baebf2d896c1b340bcc3edce432c26c81faa1cea21ca2fef1fb32ae4",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T14:42:30.080Z"
+  },
+  "wsiscool.sftp-manager@0.2.1": {
+    "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",
+    "contentHash": "95cc0a78225a74521ae95eeb0dcf5db6dadb4e174e352c4c8f5a23cc536f3d90",
+    "repoId": 1503055169,
+    "firstSeen": "2026-12-21T00:09:11.245Z"
   },
   "wst-ki.server-status@0.1.0": {
     "commit": "0beaa108f2d7233f4879454fcff0a2d0dde57b52",

@@ -7724,6 +7724,12 @@
     "repository": "wsiscool/orca-f50pro",
     "firstSeen": "2026-12-20T12:18:32.523Z"
   },
+  "wsiscool.sftp-manager": {
+    "repoId": 1503055169,
+    "ownerId": 39142639,
+    "repository": "wsiscool/orca-sftp",
+    "firstSeen": "2026-12-21T00:09:11.245Z"
+  },
   "wst-ki.server-status": {
     "repoId": 1473516434,
     "ownerId": 99245787,
