@@ -1379,6 +1379,12 @@
     "repository": "chengzi0103/orca-workbuddy-balance",
     "firstSeen": "2026-12-06T09:16:28.197Z"
   },
+  "cherrylover.multi-machine-usage": {
+    "repoId": 1504216363,
+    "ownerId": 18376501,
+    "repository": "CherryLover/orca-usage-panel",
+    "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
   "chiduk.project-canvas": {
     "repoId": 1480439235,
     "ownerId": 6385430,
@@ -2135,6 +2141,12 @@
     "repository": "dwenking/commit-file-tree",
     "firstSeen": "2026-11-26T04:43:17.080Z"
   },
+  "dxbmark.arabic-uae": {
+    "repoId": 1505171675,
+    "ownerId": 203118077,
+    "repository": "DXBMARK/orca-arabic-uae",
+    "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
   "dzyamon.ai-account-by-project": {
     "repoId": 1502666452,
     "ownerId": 103944305,
@@ -2176,6 +2188,12 @@
     "ownerId": 23515035,
     "repository": "Ehesh/orca-read-aloud",
     "firstSeen": "2026-12-02T07:02:00.596Z"
+  },
+  "eldridgeh.keel": {
+    "repoId": 1504025521,
+    "ownerId": 35240784,
+    "repository": "eldridgeh/keel",
+    "firstSeen": "2026-12-21T06:10:07.369Z"
   },
   "eliasjnior.script-runner": {
     "repoId": 1445830071,
@@ -5588,6 +5606,12 @@
     "repository": "OstKost/avari-glow-orca-tweaks",
     "firstSeen": "2026-11-12T21:13:05.981Z"
   },
+  "otherwow.bot-attendance": {
+    "repoId": 1505086990,
+    "ownerId": 24214568,
+    "repository": "OtherWow/orca-bot-attendance",
+    "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
   "othmanadi.md-audio-speech": {
     "repoId": 1486091390,
     "ownerId": 78882424,
@@ -6427,6 +6451,12 @@
     "ownerId": 108256059,
     "repository": "seigann/orca-magpie-usage",
     "firstSeen": "2026-12-05T14:15:15.233Z"
+  },
+  "selenehyun.verdict": {
+    "repoId": 1501468882,
+    "ownerId": 10769487,
+    "repository": "selenehyun/orca-verdict",
+    "firstSeen": "2026-12-21T06:10:07.369Z"
   },
   "senadaruc.grazr": {
     "repoId": 1440225977,
