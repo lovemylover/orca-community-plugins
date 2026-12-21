@@ -2429,6 +2429,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-18T14:15:53.143Z"
   },
+  "aprilvkuo.kaggle-results-board@1.0.0": {
+    "commit": "cccb31fa628fdacdfb64a21219a13273b6bedaab",
+    "contentHash": "63dfd1db01d78ac23dafdb2e1ad1e938b8b369b807e316eee5a7ed7d03f9296c",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -7618,6 +7624,12 @@
     "contentHash": "712193d28537f81384981d832f332253e1ca821d5da59ee3410e9bbea7591ca3",
     "repoId": 1505171675,
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "dxbmark.arabic-uae@0.1.3": {
+    "commit": "c47d503d414a59fa229cfcf949caa425b135d8ff",
+    "contentHash": "d5398fc9b7b8eec93ee67342527ea30b8bb652205b1897c2d649d5bc85009bd7",
+    "repoId": 1505171675,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
   },
   "dzyamon.ai-account-by-project@0.6.3": {
     "commit": "bb1e5bcffdce7cc2c0253eab7b49058da5e94795",
@@ -13313,6 +13325,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-21T13:18:24.987Z"
   },
+  "katsuotz.workspace-changes@0.5.1": {
+    "commit": "8598f5abfbb69933b56a072625ea1844051116fa",
+    "contentHash": "9708d723645273a9e924e0c322bb28b34c60bf4962c2d8bc30af99c19e3fb1d2",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -15826,6 +15844,12 @@
     "contentHash": "ec179784101ccf10709a1033c1bbafa534a2b6693848db0cd8b3615a9ec5cb57",
     "repoId": 1499463215,
     "firstSeen": "2026-12-16T16:08:21.141Z"
+  },
+  "marselkhisamov.mac-awake@0.1.0": {
+    "commit": "d0a71863689e800aba683392d17745fdde0aa8f0",
+    "contentHash": "76d62604f425f84677762839652b69fec4c4c093d3f20432cada0b387e5bc44c",
+    "repoId": 1505648090,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
   },
   "marvellouspizza.bot-projects@1.4.1": {
     "commit": "8f69bc907e9faf0e5a104fc8a02928876e16f9ba",
@@ -21413,6 +21437,12 @@
     "repoId": 1484705677,
     "firstSeen": "2026-12-10T11:13:20.554Z"
   },
+  "rainintowine.songlv-xuanzhi@1.0.0": {
+    "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",
+    "contentHash": "37de41057a7998a337bb3446bdc23e7134cc5f62e476c79bf4a681bd57708e1f",
+    "repoId": 1505681067,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
+  },
   "realcat1st.rojo-studio@0.1.0": {
     "commit": "1603fdbdd8379825e0775cf71e46febe167d0ca9",
     "contentHash": "a2ee5e0e35beda0b290803ff09ed8cc5325527f1f658caf949ae6c57b9e8e5b1",
@@ -23026,6 +23056,12 @@
     "contentHash": "e5ddd04dbaacfccd0b93fc15a8980e9ed241149ba1d6be3403317614d32f6b12",
     "repoId": 1500770450,
     "firstSeen": "2026-12-21T09:42:44.748Z"
+  },
+  "sergionius.flutter-toolkit@1.4.0": {
+    "commit": "df58f68ee435649de74e31400ae5699ddc09156d",
+    "contentHash": "7fe4236073b2c44c13197421d4d8b52ae005ba9fd2459bdb1a8fb006ead96ca0",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-21T13:42:25.640Z"
   },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
