@@ -7319,6 +7319,12 @@
     "repoId": 1486287837,
     "firstSeen": "2026-12-13T21:43:02.984Z"
   },
+  "duck-juice.launch-board@0.2.0": {
+    "commit": "a7f02acd00f391412a26dc6cf50bd4071192f06e",
+    "contentHash": "166b0d4726d18586fb21dd3ac6bea5effb26e4a6446291859d7cfc623d049e7e",
+    "repoId": 1505315879,
+    "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
   "duck1eee.void-glow@1.0.0": {
     "commit": "95133d5b72b4eb6e0b2271c96540cffe18b1dce6",
     "contentHash": "dde91ccb721368fa4de3fdb39187b790f9de468108369f0e39faf3f096f5ff49",
@@ -13973,6 +13979,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-21T08:42:14.508Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.35": {
+    "commit": "1101e017599e01a352eb5b5eeff392dd7e5e49ee",
+    "contentHash": "4fbaf8ec575b27b9a5cdc4b6aaa787a7892ef013e9d39720fcbfdf1ac2dfce12",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -15940,6 +15952,12 @@
     "contentHash": "043add65a723c4ff35cc65bf59643a628eaeaa90525a6dc74260ce76c1c8c8bb",
     "repoId": 1486323744,
     "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
+  "matrix7095.owlgate@4.12.8": {
+    "commit": "c61acc24e641ec8a3b69d306ed801fc60334b81d",
+    "contentHash": "60e730a9e150fefa0c4768614a8a53e379d65fb1439d487bfd640e1c58b9dbb9",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-21T09:06:54.857Z"
   },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
@@ -21611,6 +21629,12 @@
     "repoId": 1472466419,
     "firstSeen": "2026-11-26T08:47:35.948Z"
   },
+  "robinkit.mihomo-deck@0.1.0": {
+    "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
+    "contentHash": "6604d7d6ba4a8214bc7d4259e87001545b7ea5e78e7b70b8bf389e31a39e804e",
+    "repoId": 1505372884,
+    "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
   "robithyusuf.agent-board@0.2.0": {
     "commit": "2417722331712f9d697de2481f5ead3f8a809a6f",
     "contentHash": "0fcc07b1a5c1eb98b357ffd142bfb0a481b69f3247f85b12c5767c391dad480b",
@@ -24682,6 +24706,12 @@
     "contentHash": "b8ecd9d44002f75aeac265af3de9952c3cabf9327b8cd6ff010c440f52a70e75",
     "repoId": 1471790793,
     "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "thegram-one.thegram@5.19.0": {
+    "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",
+    "contentHash": "da1c7d69a4abc3ae3b0200f34615909352cec9164c1882a019803ef265847f09",
+    "repoId": 1505390489,
+    "firstSeen": "2026-12-21T09:06:54.857Z"
   },
   "themountaintree.agy-codex-powertools@0.1.0": {
     "commit": "0772e9c04c9ea1402c84e88bf78cf1d56967898c",

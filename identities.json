@@ -2111,6 +2111,12 @@
     "repository": "dsbugaev/orca-plugin-slicemap",
     "firstSeen": "2026-12-07T06:11:55.422Z"
   },
+  "duck-juice.launch-board": {
+    "repoId": 1505315879,
+    "ownerId": 256522395,
+    "repository": "duck-juice/launch-board-orca",
+    "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
   "duck1eee.void-glow": {
     "repoId": 1455043795,
     "ownerId": 90901839,
@@ -6182,6 +6188,12 @@
     "repository": "rmrfmybrain/orca-session-tree",
     "firstSeen": "2026-11-26T00:37:12.114Z"
   },
+  "robinkit.mihomo-deck": {
+    "repoId": 1505372884,
+    "ownerId": 36758834,
+    "repository": "robinkit/mihomo-deck",
+    "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
   "robithyusuf.agent-board": {
     "repoId": 1487172221,
     "ownerId": 93523118,
@@ -7195,6 +7207,12 @@
     "ownerId": 177523505,
     "repository": "thanut-suw-work/orca-dnb-plugin",
     "firstSeen": "2026-11-25T13:18:00.813Z"
+  },
+  "thegram-one.thegram": {
+    "repoId": 1505390489,
+    "ownerId": 345088437,
+    "repository": "thegram-one/thegram-plugin-orca",
+    "firstSeen": "2026-12-21T09:06:54.857Z"
   },
   "themountaintree.agy-codex-powertools": {
     "repoId": 1494545800,
