@@ -15935,6 +15935,12 @@
     "repoId": 1452944727,
     "firstSeen": "2026-12-07T11:42:46.162Z"
   },
+  "mancunianez.ukrainian@0.1.7": {
+    "commit": "02dc0b89a7ddf38d50b17e69ede7887d62956fa9",
+    "contentHash": "a9b5cd5f4ad9a1631f5b6c18f18155e7b67b187612c059eb82f03fd54aa41307",
+    "repoId": 1452944727,
+    "firstSeen": "2026-12-21T21:08:21.543Z"
+  },
   "manomilano.mascots@1.0.2": {
     "commit": "efe2892b503c0a3a0cde54d9211a30f0246d4f0c",
     "contentHash": "6a33c1ddcab460f0e664436771a7220f586671c12cb3bde7b9da501a5c521b7b",
