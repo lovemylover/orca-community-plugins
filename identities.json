@@ -3254,6 +3254,12 @@
     "repository": "hoon25/orca-pixel-office",
     "firstSeen": "2026-12-05T12:20:24.294Z"
   },
+  "horizonzoot.live2d-pet": {
+    "repoId": 1504928893,
+    "ownerId": 62641569,
+    "repository": "HorizonZoot/orca-live2d-pet",
+    "firstSeen": "2026-12-21T03:07:57.870Z"
+  },
   "houdunwang.droid-usage": {
     "repoId": 1480971037,
     "ownerId": 13848593,
@@ -4585,6 +4591,12 @@
     "ownerId": 36144718,
     "repository": "lornezhang66/read-aloud",
     "firstSeen": "2026-12-08T10:16:44.115Z"
+  },
+  "lotiger.lotiger-wecom": {
+    "repoId": 1503406539,
+    "ownerId": 22569428,
+    "repository": "LOTiger/orca-wecom",
+    "firstSeen": "2026-12-21T03:07:57.870Z"
   },
   "lucas-caribe.agent-kanban": {
     "repoId": 1492985306,

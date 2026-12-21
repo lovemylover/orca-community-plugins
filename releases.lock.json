@@ -6749,6 +6749,12 @@
     "repoId": 1503048252,
     "firstSeen": "2026-12-21T01:21:55.101Z"
   },
+  "dingchang-wang.wecom-connector@1.3.1": {
+    "commit": "91c57ed98bcb5daa96bea1b75af72d4444a119cc",
+    "contentHash": "8b26e5d799ad4127b5b23f85c858e84835dddfadf6256ade2db19d08a7f9ee0c",
+    "repoId": 1503048252,
+    "firstSeen": "2026-12-21T03:07:57.870Z"
+  },
   "dinhkarate.incognito-projects@0.2.0": {
     "commit": "4ef565d9ab0f8e6a877875a075d0da991594463b",
     "contentHash": "c6d0e67672c0d69b1d9c0e952c6e3cd4fea8ad65b505e4913aa90ad88c0ca9d4",
@@ -9443,6 +9449,12 @@
     "repoId": 1497126709,
     "firstSeen": "2026-12-17T13:42:28.419Z"
   },
+  "glauberborges.agent-progress-tlc@0.1.3": {
+    "commit": "979d9127fd4d6f5d7175bae059a47f66f053bf4d",
+    "contentHash": "6d3afec20dbf0c7848ae3b291ec0c0947e64d5215035c996bbd36d3e2eff3830",
+    "repoId": 1497126709,
+    "firstSeen": "2026-12-21T03:07:57.870Z"
+  },
   "gokul-kulkarni.narada@0.1.1": {
     "commit": "a2d68999f6072ac4b1c9831c4103eb32545ddbe5",
     "contentHash": "97fe453f08978dad7b9bce806955977930a1fea44b3f72656783ef95e3f03f49",
@@ -10660,6 +10672,12 @@
     "contentHash": "8835d6302e16dc8f3252e9f934788b66e461b114623cd9619b132a4f00b4f726",
     "repoId": 1484633859,
     "firstSeen": "2026-12-13T17:17:05.474Z"
+  },
+  "horizonzoot.live2d-pet@0.1.5": {
+    "commit": "8a0754da4a9c7531efc44cd03953d693a1047eb0",
+    "contentHash": "04e9046cb0f50cbd512721094dbafdfc60e7fad71c3779b46afb476115edfc7e",
+    "repoId": 1504928893,
+    "firstSeen": "2026-12-21T03:07:57.870Z"
   },
   "houdunwang.droid-usage@0.2.0": {
     "commit": "8191f3f18acb50a7a9f1fe611456ad02d41fbcb7",
@@ -14848,6 +14866,12 @@
     "contentHash": "ca25967f08b6f5125ca2212b540207d37c4ea71cd34d4a0977040fecdc227ae8",
     "repoId": 1488279032,
     "firstSeen": "2026-12-11T03:47:16.142Z"
+  },
+  "lotiger.lotiger-wecom@0.6.46": {
+    "commit": "5795fe7fc400fba197e1cb736abf33a63da3e1b4",
+    "contentHash": "fb1d6507fcdfede3b883a4a5f39a0ab400c9d0cfd3beb1dca1d0b46410ad3121",
+    "repoId": 1503406539,
+    "firstSeen": "2026-12-21T03:07:57.870Z"
   },
   "lucas-caribe.agent-kanban@0.10.0": {
     "commit": "57107fcf571a69ec2e1da4be2e21cf9429cd38e4",
@@ -26788,6 +26812,12 @@
     "contentHash": "850922f9f869cbfa602023db7c1c6fb41939f180ab7477fc4be7eb1bc5bab079",
     "repoId": 1498617152,
     "firstSeen": "2026-12-18T04:42:49.309Z"
+  },
+  "xrchitron.berth@0.1.2": {
+    "commit": "be7aad1f394e718365b963b24108e85523e07969",
+    "contentHash": "1b807e6ae71fd12b7c4d483937dc99fc32c1719302607418171f61eccfa854dc",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-21T03:07:57.870Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
