@@ -5999,6 +5999,12 @@
     "repoId": 1481537197,
     "firstSeen": "2026-12-17T03:42:47.610Z"
   },
+  "csic21.finpulse@0.6.9": {
+    "commit": "8eee0072af9c01e33908ede0b7bc7fba4009ee16",
+    "contentHash": "d57a0cb65d62af7eca731184f6b1a20382f0b1b1503c1d1d73ad35401afb1936",
+    "repoId": 1481537197,
+    "firstSeen": "2026-12-21T02:20:42.062Z"
+  },
   "ctodarealpro.specsmd-fire@0.2.0": {
     "commit": "f83363e5072777c504a1d2a9322174726ec81e2a",
     "contentHash": "4c18e78204d8603e79704c9c03cb6deb11c753397159184f51232ab39b370873",
@@ -14915,6 +14921,12 @@
     "repoId": 1478705407,
     "firstSeen": "2026-12-11T01:24:37.718Z"
   },
+  "lukechu88.weixin-clawbot@1.0.3": {
+    "commit": "d3a6c686823dc9e1e2c02a2749df2aede2b59eaf",
+    "contentHash": "7bec39fc44e3a99c5a677163d7fc7507ea8d593da35c9d38412835f3363fc248",
+    "repoId": 1478705407,
+    "firstSeen": "2026-12-21T02:20:42.062Z"
+  },
   "lukkaz.autopilot@0.1.11": {
     "commit": "31259be3e789febcee61526838d40033783e0b5a",
     "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
@@ -15256,6 +15268,12 @@
     "contentHash": "6211b018a4a3d87ac3a1fc2571771b008a5c912e8b5d2b3f0674a5fb301c19d9",
     "repoId": 1503915314,
     "firstSeen": "2026-12-21T01:47:54.726Z"
+  },
+  "mamertofabian.session-trails@0.1.5": {
+    "commit": "7c85da940850ccc320bbe451f4fec860eb71eccb",
+    "contentHash": "dd20987d25f1dd52180852fc49075ff7a86e9b893eb12b7e4869c60278893e9d",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-21T02:20:42.062Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
@@ -24010,6 +24028,12 @@
     "contentHash": "1cea6b46f52f055d6faa3bbfa58b8effd3273a2089b78bc64029c6d8fba79cef",
     "repoId": 1492177479,
     "firstSeen": "2026-12-21T02:09:20.488Z"
+  },
+  "tayduynguyen.encoding-explorer@1.10.1": {
+    "commit": "2a0aa984ce6195d0fde3ebe46d47a60bc3de954e",
+    "contentHash": "ec68b51cd7b0abea7d2b0c8843aa135d4447fdf5577022a9e785e01d7a2dbf12",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-21T02:20:42.062Z"
   },
   "tayduynguyen.encoding-explorer@1.6.0": {
     "commit": "c31be1c3d485e12ab36e15bae56c39e755d13995",
