@@ -5951,6 +5951,12 @@
     "repoId": 1476596596,
     "firstSeen": "2026-12-13T02:11:10.312Z"
   },
+  "controlplane-com.controlplane-sandbox@1.2.1": {
+    "commit": "ed71f4fecb172c29c24da8bb142bd167d24a7751",
+    "contentHash": "5eb447fa05015a2f1cf8a75a461b1a171c2baa1604a416732e51b7b851f2bdd6",
+    "repoId": 807698952,
+    "firstSeen": "2026-12-21T22:42:26.486Z"
+  },
   "cplog.github-trending@1.2.0": {
     "commit": "acb413ab058adfe3de20128e13abb21914e4f538",
     "contentHash": "54eedeb580b3845a6cd59f91edafba39e5c8eea52b3275f439f4ad8d2a1c436c",
@@ -8074,6 +8080,12 @@
     "contentHash": "e3c534eb3994d7deea3be0a497e8b52b40c5a59696a89df6f2b606d0e6b03b34",
     "repoId": 1497977916,
     "firstSeen": "2026-12-18T11:14:26.302Z"
+  },
+  "elourenco.legion@1.0.10": {
+    "commit": "2dcb04045c529d9c7974b3a3987931431835b001",
+    "contentHash": "4710c0d7c54332bd39893c591b91da7dc07fe7f10d26f57be23805025d8abf60",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T22:42:26.486Z"
   },
   "elourenco.legion@1.0.3": {
     "commit": "b7834c263e5902844727afd1c5fb31570ba6f9f1",
