@@ -1037,6 +1037,12 @@
     "repository": "blackfyre/orca-blackfyre",
     "firstSeen": "2026-12-08T13:42:46.369Z"
   },
+  "blank-1.office-studio": {
+    "repoId": 1505283316,
+    "ownerId": 30788027,
+    "repository": "blank-1/orca-office-studio",
+    "firstSeen": "2026-12-21T07:42:39.068Z"
+  },
   "blaylock1988.markdown-diff": {
     "repoId": 1485232921,
     "ownerId": 62247634,
@@ -4207,6 +4213,12 @@
     "ownerId": 191890244,
     "repository": "KevinChu1110/driftnet-orca-plugin",
     "firstSeen": "2026-12-16T07:42:25.539Z"
+  },
+  "khaaleoo.orchard": {
+    "repoId": 1505292556,
+    "ownerId": 44858821,
+    "repository": "khaaleoo/orca-orchard",
+    "firstSeen": "2026-12-21T07:42:39.068Z"
   },
   "kianxm.luau-syntax": {
     "repoId": 1446327006,
