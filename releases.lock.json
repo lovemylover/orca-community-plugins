@@ -4397,6 +4397,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-18T20:28:23.700Z"
   },
+  "cedarloom.cedarloom@0.11.0": {
+    "commit": "9d4dbd2c5a3f5cd87f80abe2074d47119c592a36",
+    "contentHash": "989d5132d91a148acfa9f0636d971962a56f466a2cf380e115958f1736b97240",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-21T15:42:38.644Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
@@ -4474,6 +4480,12 @@
     "contentHash": "5c37f6a3663cc48bd468fa99ee8928440091fcd696ac80e7afe7800d1d563d26",
     "repoId": 1477892506,
     "firstSeen": "2026-12-18T20:28:23.700Z"
+  },
+  "cedarloom.ponytail@0.4.0": {
+    "commit": "ac5ea64f888bbafa89020e5d5049b57fdd0d43ba",
+    "contentHash": "2cf951096084e1d7ebbe7db608e9a32c9d598d433f1239a2b9680689c52a6d5d",
+    "repoId": 1477892506,
+    "firstSeen": "2026-12-21T15:42:38.644Z"
   },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
@@ -8008,6 +8020,12 @@
     "contentHash": "22ec099f87d4e658e00918fed95d15e1b1f6eb366e717dfed8273acf9ed0b909",
     "repoId": 1497977916,
     "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
+  "elourenco.legion@1.0.7": {
+    "commit": "143feda563f8e2435e2ba4b0b4bdcb553e59204f",
+    "contentHash": "63b8c8b4bb11a920f7767153da2f86245481b98152c6b3511c0628008ac2dc37",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T15:42:38.644Z"
   },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
@@ -13367,6 +13385,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-21T13:42:25.640Z"
   },
+  "katsuotz.workspace-changes@0.5.2": {
+    "commit": "25b556589a27ff209d9c942cbd11d859e167fef2",
+    "contentHash": "901eb0b3f91f768257ccf23d16a39c7f4413dadeb77772cf96f6e24fe1768b81",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-21T15:42:38.644Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -15646,6 +15670,12 @@
     "contentHash": "0559fbc78f540bc65540fde0c57f320bdc80d0a6dd50cf1a2866a998658bc9e1",
     "repoId": 1503727398,
     "firstSeen": "2026-12-21T12:25:37.241Z"
+  },
+  "lyh20073.intelligent-ui@4.6.0": {
+    "commit": "289529ec0e46cebf28a552942298ccb034c5ddc3",
+    "contentHash": "044241f4b97e1d99f07466eb1d0852c8932c67d056ac81628c288bf40cc7b304",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-21T15:42:38.644Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
