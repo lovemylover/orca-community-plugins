@@ -28217,6 +28217,12 @@
     "repoId": 1505182929,
     "firstSeen": "2026-12-21T06:52:53.191Z"
   },
+  "zrishen.wechat-panel@0.4.0": {
+    "commit": "992256c8b578450bcf27e0eb1fcee08a398eca35",
+    "contentHash": "24e72e8413cc544c0fbb051140698e2f8fdd11ea3344a83ce7bf04393d879eb3",
+    "repoId": 1505182929,
+    "firstSeen": "2026-12-21T07:19:47.017Z"
+  },
   "zrishen.weixin-panel@0.1.1": {
     "commit": "5e10adabbd4e3a8217ab9fa8453f2fead4eb7a55",
     "contentHash": "8640a6f0d07824f5ef71df2fabbf65459d53f1890e976d34f2e161864added8d",
