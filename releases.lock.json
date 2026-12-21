@@ -19919,6 +19919,12 @@
     "repoId": 1496308183,
     "firstSeen": "2026-12-21T03:42:49.320Z"
   },
+  "ohthanasak.thai-language-pack@0.1.12": {
+    "commit": "ddddfe80391a9b53e6477777af110e07c18123d2",
+    "contentHash": "5bf3b0b3a853fba88323992c1e45fe96acd032c86416d46a2251854fec6bd554",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-21T20:15:47.400Z"
+  },
   "ohthanasak.thai-language-pack@0.1.2": {
     "commit": "80125c317f5ad4c1f5ab116b069f5bdd8efc40bf",
     "contentHash": "4c4140a060b9c306cb77e6fc8820cd577d01edc284e59efdbca7f466d6614918",
@@ -20410,6 +20416,12 @@
     "contentHash": "0cd65dd282a96f4077640cbfa8bac0d4c89bb1e92dbdca93f1ea83184f7f2bbb",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T18:17:42.730Z"
+  },
+  "otherwow.bot-attendance@1.4.8": {
+    "commit": "4253662fee252519769854baf5de3519c29a9fed",
+    "contentHash": "57e6ede11841c6c81a83c1ffd8ab0b3c858427abcf79a5171880fa0079333e8d",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T20:15:47.400Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
