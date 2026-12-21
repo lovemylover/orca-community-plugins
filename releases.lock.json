@@ -2039,6 +2039,12 @@
     "repoId": 1464882736,
     "firstSeen": "2026-11-22T15:42:28.664Z"
   },
+  "apoloss.crew@0.4.0": {
+    "commit": "c858db8346a631a6fb0bf65b6bc9ab106ff09d8e",
+    "contentHash": "ea15fb88c19bf5c0a0fb1d80fc875148b2008a96d8f1ccf747582e13174687d0",
+    "repoId": 1506007964,
+    "firstSeen": "2026-12-21T19:08:09.669Z"
+  },
   "appetizers-io.outrider@0.1.0": {
     "commit": "632fb143916215f1a57ad5040a3f27a9a415dc8e",
     "contentHash": "ddfad504584e9a4ce61552199a0f998659547517c871838d95f4f8504cbbe514",
@@ -13228,6 +13234,12 @@
     "contentHash": "d757f438ee1de833d6795b00c00fee23f6d22a64cddeece0a4a557a156f8bacd",
     "repoId": 1491805490,
     "firstSeen": "2026-12-18T17:14:42.816Z"
+  },
+  "jvm-builds.runner@0.11.0": {
+    "commit": "832ed85f4d2cbc904424668ef9166e17f52de517",
+    "contentHash": "248580a539bd09d85c392673c07bf96410eb81c044ab145348a0f3c05c1f00a6",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-21T19:08:09.669Z"
   },
   "jvm-builds.runner@0.3.0": {
     "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",
