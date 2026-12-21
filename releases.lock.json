@@ -971,6 +971,12 @@
     "repoId": 1455936895,
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "afterthougt.antigravity-themes@1.0.1": {
+    "commit": "f2c96cd22d70f2bb529bc8ac05906688b0f20093",
+    "contentHash": "2a857c0b43183ac0f7b0f35d9c29a471fda4d584c3884bb02e856e692355e226",
+    "repoId": 1505352929,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
   "agentguard-run.agentguard@0.1.1": {
     "commit": "04e81cf2e2faeb1f8d5f5634a488470c3c4a9acb",
     "contentHash": "659c2f8c15c5873bb323a9f84ae48b087ee56efc8aadeae4ae42396351d27b77",
@@ -13241,6 +13247,12 @@
     "repoId": 1505292556,
     "firstSeen": "2026-12-21T07:42:39.068Z"
   },
+  "khaaleoo.orchard@0.1.1": {
+    "commit": "d28cf37b168e59f64bbc5ded35b3465ea00124f6",
+    "contentHash": "836408eee8a849eeac75e9e7a2009e2f97ee99af4b112e3ae242b2d19cbac002",
+    "repoId": 1505292556,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
   "kianxm.luau-syntax@1.0.2": {
     "commit": "de2bdd778acb3925b2e024f8a0465ca429697e0f",
     "contentHash": "9f34fbae3f3b9981ea92d61b176807cfc1da6370174de5e5eef28b797a18a390",
@@ -13954,6 +13966,12 @@
     "contentHash": "c025269651603838ed22c55e5097dea3df3718eaf915c672b8909341424aa30c",
     "repoId": 1496075477,
     "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
+  "leekh4232.hossam-orcaboard@0.9.34": {
+    "commit": "e3e10ba8944dd61a458cfa597fa8009b1b70f80d",
+    "contentHash": "fbdebc39c55c1599729da9ae8dc04ef6585976146f4c53c168c9f6a3172386cc",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
   },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
@@ -15917,6 +15935,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-21T05:17:49.438Z"
   },
+  "matrix7095.owlgate@4.12.7": {
+    "commit": "6d7865f84b89769e8ae8ca944f499a9c101d7907",
+    "contentHash": "043add65a723c4ff35cc65bf59643a628eaeaa90525a6dc74260ce76c1c8c8bb",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
     "contentHash": "1f9c50745430e55cdfa0bc4aa6afaaa2259c400abfcf4ab1bec421aa1637c825",
@@ -16612,6 +16636,12 @@
     "contentHash": "61e2555b23dcd18dcabe42a6cb6857a3141dd836df0df43b2fd4f84ee840f762",
     "repoId": 1487128221,
     "firstSeen": "2026-12-20T14:19:27.654Z"
+  },
+  "mel0day.env-monitor@1.1.2": {
+    "commit": "aa010e1cf7160f0ea704630fe9444d1592fd13ae",
+    "contentHash": "77702730cc46dc3d0f25e58fffd9b5deb0d037ef94ef02f9475b574a3d4df171",
+    "repoId": 1487128221,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
   },
   "mercs600.cezar-monitor@0.6.0": {
     "commit": "d5c606545b8fc328c8341ffbcb42b93b45fbae45",
@@ -19199,6 +19229,12 @@
     "repoId": 1472732560,
     "firstSeen": "2026-12-15T14:21:33.536Z"
   },
+  "noppu-labs.phpantom@0.8.1": {
+    "commit": "361e9a6ccaec314c0e3239f0f81516435a5112d7",
+    "contentHash": "14802162d87aa049e782621506cce8e1a43a8540671e366afb9927501dc3c61e",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
+  },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
@@ -19876,6 +19912,12 @@
     "contentHash": "d5d813c9aaca63e83709dc668949287f5eed2ee87b9987fa53495288975bb502",
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T07:42:39.068Z"
+  },
+  "otherwow.bot-attendance@1.4.1": {
+    "commit": "d543f743f70cae84927ffb806a5b5752e0508db9",
+    "contentHash": "c37eb98311597e0a117a9472534d3b472ef9144f19ada73c86b0100228afd3b6",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T08:42:14.508Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
