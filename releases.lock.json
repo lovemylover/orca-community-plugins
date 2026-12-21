@@ -1523,6 +1523,12 @@
     "repoId": 1478610835,
     "firstSeen": "2026-12-05T18:42:53.411Z"
   },
+  "allgorithm.worktree-skills@0.2.0": {
+    "commit": "95dd5b7cd1c9258ffb6d1f89a5cfe10bfc9ca8a9",
+    "contentHash": "f59063ff5a3ce54df568a668cf8f30dc6cc41acd9510ee14e206a68d0dcf0119",
+    "repoId": 1478610835,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
   "alraies.recent@0.1.0": {
     "commit": "06ed6e6ffff4570fb81df15e19c6c532dc93021b",
     "contentHash": "a640cefc8aac71120a7e44438262c336253e876c467701d43c787d60ea71f81e",
@@ -7997,6 +8003,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-20T14:42:30.080Z"
   },
+  "elourenco.legion@1.0.6": {
+    "commit": "b78624d6b36f6d2b2278dd443a17998c7ed4c49a",
+    "contentHash": "22ec099f87d4e658e00918fed95d15e1b1f6eb366e717dfed8273acf9ed0b909",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
   "emamalet.git-log@0.1.10": {
     "commit": "48bfd4460d821af8be852cd02e6e729e07dc1af5",
     "contentHash": "04c37e39cba7f3c52e9d4e87503b1f91edcbdbc84c4c928ec4e643997f5ccc3d",
@@ -11152,6 +11164,12 @@
     "contentHash": "b152ad25dc822724b330033375f59f0e23e0f8421d0bdf717f191b1fbf4d5d85",
     "repoId": 1501741176,
     "firstSeen": "2026-12-20T17:44:03.265Z"
+  },
+  "hyperherox.fixly@0.15.0": {
+    "commit": "d74c2c07762bec915863df0e9c73f1b38711891e",
+    "contentHash": "4f63b958986797c104ca67f884981b9899d10f117d5f8238a234c889ed654426",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
   },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
@@ -15281,6 +15299,12 @@
     "repoId": 1492985306,
     "firstSeen": "2026-12-21T10:42:46.964Z"
   },
+  "lucas-caribe.agent-kanban@0.13.0": {
+    "commit": "cce0a06f6e0b5570ff828c10d4fe48491c136966",
+    "contentHash": "b78866455c5e75e4965985f902ba3ba577513c37a124379af0f14a521aa5aaa3",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
   "lucas-caribe.agent-kanban@0.4.0": {
     "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
     "contentHash": "0db92eeb3f3bed5e8597e5847942a4f4b1e832d41916d08b503638384e9fbbd2",
@@ -15868,6 +15892,12 @@
     "contentHash": "76d62604f425f84677762839652b69fec4c4c093d3f20432cada0b387e5bc44c",
     "repoId": 1505648090,
     "firstSeen": "2026-12-21T13:42:25.640Z"
+  },
+  "marselkhisamov.mac-awake@0.1.1": {
+    "commit": "6a445bd8333a9bb9d7f45b9e7d74e30d186a0dc5",
+    "contentHash": "21357585e3525fb1fb9d0540d7bf4a9f3e557f34f6011f8b881627c8f2bbad78",
+    "repoId": 1505648090,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
   },
   "marvellouspizza.bot-projects@1.4.1": {
     "commit": "8f69bc907e9faf0e5a104fc8a02928876e16f9ba",
@@ -27430,6 +27460,12 @@
     "contentHash": "aecfc1b2dfe1d761e86a7d9d83ea71c57b7ff25bcf8a569b4a80ba6a4ade0da9",
     "repoId": 1499615835,
     "firstSeen": "2026-12-19T18:15:12.256Z"
+  },
+  "x7peeps.bot-world-cn@1.2.0": {
+    "commit": "9a6fab8f1a6a560d4d85e938e90110b67763fcdf",
+    "contentHash": "a34249a7abde4e977f3b3133e86ca0710a8ffa1be01167424a3e996e8d7691c6",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-21T15:15:36.908Z"
   },
   "xbsheng.agentvault@0.1.1": {
     "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
