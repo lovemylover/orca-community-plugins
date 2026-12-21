@@ -1097,6 +1097,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-20T02:18:25.975Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.316": {
+    "commit": "22c585daeca889cde2c590d1c22a4239197fde35",
+    "contentHash": "e3948821ff7512febddef3820d2df6c32d6c4aa7cb574d1a751e995f889a4065",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-21T02:09:20.488Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -13763,6 +13769,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-19T10:17:12.751Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.27": {
+    "commit": "48f7a9909c6ffd0283dcf6fcebccad05edf37c20",
+    "contentHash": "9d669b350e3ead5bc14a7a7a970eeb26dd8fe44e75126ea3b14a1c03b973df8f",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-21T02:09:20.488Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -23992,6 +24004,12 @@
     "contentHash": "e357694c45776effa1b94d3e5a99978a9472c159c98157b82f881c21e12056a0",
     "repoId": 1467818076,
     "firstSeen": "2026-12-09T16:45:35.345Z"
+  },
+  "tayduynguyen.encoding-explorer@1.10.0": {
+    "commit": "7e94a7f7393d77ffeac5ceaf68fb225e6b626048",
+    "contentHash": "1cea6b46f52f055d6faa3bbfa58b8effd3273a2089b78bc64029c6d8fba79cef",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-21T02:09:20.488Z"
   },
   "tayduynguyen.encoding-explorer@1.6.0": {
     "commit": "c31be1c3d485e12ab36e15bae56c39e755d13995",
