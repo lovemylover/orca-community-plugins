@@ -8087,6 +8087,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-21T22:42:26.486Z"
   },
+  "elourenco.legion@1.0.11": {
+    "commit": "4b92ee51cd0d9000843fb72e5f9ee539d3dd8783",
+    "contentHash": "1ea38375a544f511e7b6cb55668c155e9384f470bd44790a7e8fbc33553337e4",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-21T23:14:22.290Z"
+  },
   "elourenco.legion@1.0.3": {
     "commit": "b7834c263e5902844727afd1c5fb31570ba6f9f1",
     "contentHash": "5e48a2f5e6c1c0865dc0333ae0c5f9dee60fb71c88c888ad98eaf12f725c564a",
@@ -16823,6 +16829,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-20T23:16:51.738Z"
   },
+  "matteoeusebi.italiano@1.4.317": {
+    "commit": "2a7eb0e234ec95a1f5825c18ffd2c99d8d442285",
+    "contentHash": "71a76e0f3109483fd8d7405cf178ca3362106a9103183553501dca12f5cb5334",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-21T23:14:22.290Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -21148,6 +21160,12 @@
     "contentHash": "b6c1e928b52b5cbc6816bdd66e23fe3cda85c1bdf072cfe2cc0056f698fc1d8b",
     "repoId": 1441284983,
     "firstSeen": "2026-12-07T21:42:44.382Z"
+  },
+  "piter75.gruvbox-material-theme@1.1.2": {
+    "commit": "d1d9bd182ee45d91424ade478bfe9586c6731811",
+    "contentHash": "0e7750970c158ee23567557177cc9c37e8b5fff6816eb77aa798ff70ab197b3c",
+    "repoId": 1441284983,
+    "firstSeen": "2026-12-21T23:14:22.290Z"
   },
   "pkj8282.goal-list@0.1.0": {
     "commit": "1786157579db5a530b8d2f6f7cd2dcbe858ef752",
