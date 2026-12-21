@@ -9125,6 +9125,12 @@
     "repoId": 1504889620,
     "firstSeen": "2026-12-21T11:15:17.180Z"
   },
+  "flumpiey.nx-runner@0.1.2": {
+    "commit": "ed0bdd21b7cec7086104263b86e6ce9fb49453c9",
+    "contentHash": "853c19f187b8379a60142f328d398594e1510f41b61408dd727dd41c30999e52",
+    "repoId": 1504889620,
+    "firstSeen": "2026-12-21T12:25:37.241Z"
+  },
   "flux-ai-agent.fluxcut@1.46.2": {
     "commit": "a3f7a2a011b1d81e85c3f80591dd50a08012b43e",
     "contentHash": "da7d88a0e0a921458409edd13891b24090656868c50515ddc00ac1bd82cb5f43",
@@ -13271,6 +13277,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-19T05:14:03.222Z"
   },
+  "katsuotz.workspace-changes@0.4.1": {
+    "commit": "42ebd29118c0e291f78eb33eb7da005b559e3706",
+    "contentHash": "e68fa4031c5dcf2d8c0cfb6cdb1330cbc31fdec23b22df47f002c105943561a3",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-21T12:25:37.241Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -15538,6 +15550,12 @@
     "contentHash": "598859a72ee52503ac9e3c42faf815d9bab1ad14abab371c862c17b17f951dab",
     "repoId": 1503727398,
     "firstSeen": "2026-12-21T07:08:12.690Z"
+  },
+  "lyh20073.intelligent-ui@4.5.2": {
+    "commit": "a5abb6b2b7da3657fbb9cf18ae26f84bfcc09f63",
+    "contentHash": "0559fbc78f540bc65540fde0c57f320bdc80d0a6dd50cf1a2866a998658bc9e1",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-21T12:25:37.241Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
