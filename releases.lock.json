@@ -6755,6 +6755,12 @@
     "repoId": 1503048252,
     "firstSeen": "2026-12-21T03:07:57.870Z"
   },
+  "dingchang-wang.wecom-connector@1.4.0": {
+    "commit": "975cd03d12b81ef014e28a4b4c8a170fdf234a9d",
+    "contentHash": "64f05a2a38955d12f33360c8e6beb9a8763f2dc84b22b9b9074d0ba66f3ef7a8",
+    "repoId": 1503048252,
+    "firstSeen": "2026-12-21T03:19:10.789Z"
+  },
   "dinhkarate.incognito-projects@0.2.0": {
     "commit": "4ef565d9ab0f8e6a877875a075d0da991594463b",
     "contentHash": "c6d0e67672c0d69b1d9c0e952c6e3cd4fea8ad65b505e4913aa90ad88c0ca9d4",
@@ -15316,6 +15322,12 @@
     "contentHash": "dd20987d25f1dd52180852fc49075ff7a86e9b893eb12b7e4869c60278893e9d",
     "repoId": 1503915314,
     "firstSeen": "2026-12-21T02:20:42.062Z"
+  },
+  "mamertofabian.session-trails@0.1.7": {
+    "commit": "db4f909993e857b2f529a4ebe05bb54cf80381d4",
+    "contentHash": "95aa0383cfa77d5859a01d22ebf8f8606666658159ab49c1330943343dc71c78",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-21T03:19:10.789Z"
   },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
@@ -24700,6 +24712,12 @@
     "contentHash": "e9099a147459dea726164706d7f6bc2ad84c92948668454cea52b9a5ba9fad0d",
     "repoId": 1488281488,
     "firstSeen": "2026-12-08T13:12:12.324Z"
+  },
+  "toknlabs.tokn@0.1.0": {
+    "commit": "e78b496acc28034b0d016d657e746354c3d204a8",
+    "contentHash": "37229cc7b0f0e9f527cc7a02165c8f9477ae94ea350ed7a3d30697cd36903d24",
+    "repoId": 1505078268,
+    "firstSeen": "2026-12-21T03:19:10.789Z"
   },
   "tom648773-hue.task-board@0.4.23": {
     "commit": "72dc08795567ab3fcc24141e119d2e26fb1f0ea6",
