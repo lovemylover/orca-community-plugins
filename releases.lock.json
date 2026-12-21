@@ -26387,6 +26387,12 @@
     "repoId": 1500074142,
     "firstSeen": "2026-12-21T05:17:49.438Z"
   },
+  "wilsonliu123.bot-fleet@0.2.4": {
+    "commit": "e62610395cc858a91cd07af0c7bc0188345ab131",
+    "contentHash": "9872e14deaf8d8daa08304c724d7aaab96cd1c8d3c2d2ca2f6d2d015c9c998a2",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-21T09:20:31.345Z"
+  },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
     "contentHash": "983e44f8bbe40b191c5f247491eeac6174b2de61964f208c070b03600e537719",
@@ -26560,6 +26566,12 @@
     "contentHash": "e57106325c2ea3515b1e4ccd7c02da7d59b5a87d89a9825bc75b7c9faa3141a2",
     "repoId": 1453595219,
     "firstSeen": "2026-12-21T07:42:39.068Z"
+  },
+  "wilsonliu123.token-pulse@0.3.4": {
+    "commit": "b2dcef8ec8bd36c60b922b8f2f552d1f919b3e0f",
+    "contentHash": "79d74ff2a2bcbab507c1456045158ef423d4f0418fee0bf72d98c5e05ddd5bfd",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-21T09:20:31.345Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
@@ -28378,6 +28390,12 @@
     "contentHash": "24e72e8413cc544c0fbb051140698e2f8fdd11ea3344a83ce7bf04393d879eb3",
     "repoId": 1505182929,
     "firstSeen": "2026-12-21T07:19:47.017Z"
+  },
+  "zrishen.wechat-panel@0.5.0": {
+    "commit": "9b35504a4bb6b7fc71bf1994812cc93dec9a627c",
+    "contentHash": "8973e3c6ee20c5a744e8d4cda6eaf0e4e99721b2bb881f7dfc351b8a3df5aec4",
+    "repoId": 1505182929,
+    "firstSeen": "2026-12-21T09:20:31.345Z"
   },
   "zrishen.weixin-panel@0.1.1": {
     "commit": "5e10adabbd4e3a8217ab9fa8453f2fead4eb7a55",
