@@ -3293,6 +3293,12 @@
     "repoId": 1500548714,
     "firstSeen": "2026-12-18T14:42:30.158Z"
   },
+  "bejibxeop.selective-stage@2.7.2": {
+    "commit": "1dde2766ace67eb5f1290a8c8fb3cdbd1d7d704f",
+    "contentHash": "a55ea68efb87e66427187c82bc83d4f6493fe1a58012b9c6e24ef29ff8167180",
+    "repoId": 1500548714,
+    "firstSeen": "2026-12-21T11:42:20.244Z"
+  },
   "bertrank.stryl-bot@0.1.0": {
     "commit": "3cb1b0c0ce2c97ab89e836e545cead67876e45a6",
     "contentHash": "1bae8c601669fc56cc0c06a34f591c55a7abfd1db6345b5f697b73713319f96d",
@@ -3400,6 +3406,12 @@
     "contentHash": "784c0af09a54611454cd2856c98bc90124485cf7d8f60d387453cf3243687cf0",
     "repoId": 1487088738,
     "firstSeen": "2026-12-20T08:42:38.329Z"
+  },
+  "bjorne1.project-tasks@0.2.0": {
+    "commit": "a4a80861d43cc15fcea2193948904e276543c598",
+    "contentHash": "68ce7ddc03b00dd0aed2a84cf006903e5da0c566650bf60d9ae2fc8fd9745710",
+    "repoId": 1487088738,
+    "firstSeen": "2026-12-21T11:42:20.244Z"
   },
   "blackfyre.blackfyre-theme@1.0.0": {
     "commit": "ed5eb0765915ff186d9ca940f7a37603dd802d17",
@@ -7840,6 +7852,12 @@
     "contentHash": "305df5ed89af1ec0ae8f6927a9fae878d7cf35ed4739befdb5d17bb2a1f52013",
     "repoId": 1504025521,
     "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
+  "eldridgeh.keel@1.3.6": {
+    "commit": "92e7e165a06e4d5bc75b7b93c127dbc0c4e664b1",
+    "contentHash": "02b5c937ad6057912f969dbab36feaa191c38222fc00c24a8fd05904f7b65c64",
+    "repoId": 1504025521,
+    "firstSeen": "2026-12-21T11:42:20.244Z"
   },
   "eliasjnior.script-runner@1.2.0": {
     "commit": "83f7f82583a54b1fbf5a1191b0cc1195a1821161",
@@ -21748,6 +21766,12 @@
     "contentHash": "6604d7d6ba4a8214bc7d4259e87001545b7ea5e78e7b70b8bf389e31a39e804e",
     "repoId": 1505372884,
     "firstSeen": "2026-12-21T09:06:54.857Z"
+  },
+  "robinkit.mihomo-deck@0.1.1": {
+    "commit": "f85350b8921fe5c14ced5c6ee3bec3ac3fad2a28",
+    "contentHash": "84d80734be06bd433e91f1d515682a1462f309d864eab3578c9a0aea7d42705f",
+    "repoId": 1505372884,
+    "firstSeen": "2026-12-21T11:42:20.244Z"
   },
   "robithyusuf.agent-board@0.2.0": {
     "commit": "2417722331712f9d697de2481f5ead3f8a809a6f",
