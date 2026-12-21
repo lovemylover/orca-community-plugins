@@ -9113,6 +9113,12 @@
     "repoId": 1502716977,
     "firstSeen": "2026-12-19T16:15:06.373Z"
   },
+  "fluencelabs.ai-spend@0.1.4": {
+    "commit": "eb77dabd090a32918ecb61a2cb0d1fd3eaf20111",
+    "contentHash": "225e9ce8207ddca4e666b76be59241823a52e1791e878750941ebeab4b61daaa",
+    "repoId": 1502716977,
+    "firstSeen": "2026-12-21T13:07:17.498Z"
+  },
   "flumpiey.log-viewer@0.2.0": {
     "commit": "9234b2edd67ed4d90af00209fce124d98962d83f",
     "contentHash": "39874a2163eb64e643f60b5c74397512edeb15fba9725ef723baa8679ede338f",
@@ -11860,6 +11866,12 @@
     "contentHash": "9973545aa26ea793d219ba3dd62c925592b032c823a8cf455da3ea191ac4b29b",
     "repoId": 1504625225,
     "firstSeen": "2026-12-21T12:08:53.715Z"
+  },
+  "infstellar.qq-wechat-bridge@0.3.1": {
+    "commit": "daf01130896e592a446ef88deff8547ec03c6867",
+    "contentHash": "29adf5da576b90fc4914765046c5c644ffd76d56542495fd96117f9272e2f3fd",
+    "repoId": 1504625225,
+    "firstSeen": "2026-12-21T13:07:17.498Z"
   },
   "injaytseng.dmind@0.1.0": {
     "commit": "7edfb8e8d62addda3d9fc5bd64dc76e846c2971a",
@@ -20129,6 +20141,12 @@
     "repoId": 1505086990,
     "firstSeen": "2026-12-21T12:43:27.452Z"
   },
+  "otherwow.bot-attendance@1.4.4": {
+    "commit": "a623db18538dd77d378cf9d4a0f31959942ba5cd",
+    "contentHash": "09143a9a2203379b4d49b8374660132a7374d15022b13cfce4a21be4f32bc18b",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-21T13:07:17.498Z"
+  },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
     "contentHash": "d6840ef3b3cc41aca36c0658748131f6f44647676e7871eba49e865a8ce3d03d",
@@ -22750,6 +22768,12 @@
     "contentHash": "40d8d36bd914f20b0f900484cf395e8acdd418fc046849e6a93251103e2b55f2",
     "repoId": 1501468882,
     "firstSeen": "2026-12-21T06:10:07.369Z"
+  },
+  "selenehyun.verdict@0.5.0": {
+    "commit": "3e08105100e529ae2ee3eb97f644fafa58ab8358",
+    "contentHash": "be92cc52208dec6ab05e940e363ff38530c70b0b99690fd2b00ec938fc412dcb",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-21T13:07:17.498Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
