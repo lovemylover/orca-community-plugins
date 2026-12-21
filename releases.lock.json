@@ -1007,6 +1007,12 @@
     "repoId": 1502245813,
     "firstSeen": "2026-12-18T16:42:46.814Z"
   },
+  "agimaulana.mobile-devices@0.1.0": {
+    "commit": "ad0368bae7d9ee6fd3f316675b8264048baa97d9",
+    "contentHash": "87fbddccfc899ee794b20e283558a708fd18c109e536df5f9b847af11af82148",
+    "repoId": 1505720630,
+    "firstSeen": "2026-12-21T14:16:56.358Z"
+  },
   "ahang008.review-board@0.1.0": {
     "commit": "8b6d07cb1cce472650459a00eeac7d1cd1502402",
     "contentHash": "2feb393dba7e0b0d49f907635e035b1ba48ce8439813a78c40123ace57ab788c",
@@ -9160,6 +9166,12 @@
     "contentHash": "853c19f187b8379a60142f328d398594e1510f41b61408dd727dd41c30999e52",
     "repoId": 1504889620,
     "firstSeen": "2026-12-21T12:25:37.241Z"
+  },
+  "flumpiey.nx-runner@0.1.3": {
+    "commit": "ee1c96aeb434f2f9c949921293c6e383d76782b0",
+    "contentHash": "0939633b172224fc6046ce2f47bc4fe6b32c7b2d42327c0d48b80cc6b483d2c4",
+    "repoId": 1504889620,
+    "firstSeen": "2026-12-21T14:16:56.358Z"
   },
   "flux-ai-agent.fluxcut@1.46.2": {
     "commit": "a3f7a2a011b1d81e85c3f80591dd50a08012b43e",
@@ -20327,6 +20339,12 @@
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
   },
+  "pamaforce.magpie-quota@0.1.0": {
+    "commit": "384cde22c9cdd25cab65e2339ae95c1d62127a66",
+    "contentHash": "592d95d25f226497f6f2fa2993c439f14fb1565a18c784a48ec6b1405708c075",
+    "repoId": 1505737131,
+    "firstSeen": "2026-12-21T14:16:56.358Z"
+  },
   "panlijia1007.nkust-usage@0.2.0": {
     "commit": "622ca2ddea39ea60d3b292ba8fb7d5c0e08a4b81",
     "contentHash": "351f35212c25a151569d2cadacb5338d4bd941be4692c047ed042577ef64a56c",
@@ -23063,6 +23081,12 @@
     "repoId": 1500770450,
     "firstSeen": "2026-12-21T13:42:25.640Z"
   },
+  "sergionius.flutter-toolkit@1.4.1": {
+    "commit": "a1b2e6b0e47878beb87b6e43449d205eb8ee10a8",
+    "contentHash": "6b6147505ecad16755cd0e3f1f394f471c7bd3a8d751afac49cbeb7fdde647b6",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-21T14:16:56.358Z"
+  },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
     "contentHash": "f152094757185144424f802ac2e1b61abe627685d78db17c91c313f523468865",
@@ -24634,6 +24658,12 @@
     "contentHash": "e319c76990fa596ee79c89e6c9c99d7f0e718c92d4035b7f8ad303e3112c4eb4",
     "repoId": 1480775048,
     "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
+  "tat-l.mission-control-panel@0.3.1": {
+    "commit": "d165949911f5af1f59c73667b34d232a86eeef65",
+    "contentHash": "a3ceb5a4790087ea47b4893446db3f618d9c76eca84c514ca45c52c4445d3eba",
+    "repoId": 1505603114,
+    "firstSeen": "2026-12-21T14:16:56.358Z"
   },
   "tauri-epo.pstack-orca@0.1.1": {
     "commit": "091c3894b633caa6141f29ffa451cd012db1da6f",

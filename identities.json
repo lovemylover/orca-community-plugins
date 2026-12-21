@@ -293,6 +293,12 @@
     "repository": "AgiMaulana/orca-kotlin-lsp",
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "agimaulana.mobile-devices": {
+    "repoId": 1505720630,
+    "ownerId": 8645266,
+    "repository": "AgiMaulana/orca-mobile-devices",
+    "firstSeen": "2026-12-21T14:16:56.358Z"
+  },
   "ahang008.review-board": {
     "repoId": 1485479252,
     "ownerId": 231811424,
@@ -5744,6 +5750,12 @@
     "repository": "palulabs/orca-tycoon",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "pamaforce.magpie-quota": {
+    "repoId": 1505737131,
+    "ownerId": 72378846,
+    "repository": "pamaforce/orca-magpie-quota",
+    "firstSeen": "2026-12-21T14:16:56.358Z"
+  },
   "panlijia1007.nkust-usage": {
     "repoId": 1501176363,
     "ownerId": 206833175,
@@ -7183,6 +7195,12 @@
     "ownerId": 294865819,
     "repository": "TaplioOfficial/taplio-orca-plugin",
     "firstSeen": "2026-12-02T13:46:52.752Z"
+  },
+  "tat-l.mission-control-panel": {
+    "repoId": 1505603114,
+    "ownerId": 71141857,
+    "repository": "TAT-L/orca-mission-control-panel",
+    "firstSeen": "2026-12-21T14:16:56.358Z"
   },
   "tauri-epo.pstack-orca": {
     "repoId": 1467818076,
