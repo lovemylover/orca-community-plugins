@@ -659,6 +659,12 @@
     "repository": "apple-ouyang/orca-workspace-all-done-notify",
     "firstSeen": "2026-12-07T07:49:25.843Z"
   },
+  "applixus-a-s.getasoplan": {
+    "repoId": 1504959145,
+    "ownerId": 289398669,
+    "repository": "Applixus-A-S/getasoplan-orca",
+    "firstSeen": "2026-12-21T00:38:58.004Z"
+  },
   "appricoder.teamwork-orca": {
     "repoId": 1483824647,
     "ownerId": 120172308,
@@ -5599,6 +5605,12 @@
     "ownerId": 15814449,
     "repository": "palulabs/orca-tycoon",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "panlijia1007.nkust-usage": {
+    "repoId": 1501176363,
+    "ownerId": 206833175,
+    "repository": "Panlijia1007/orca-nkust-usage",
+    "firstSeen": "2026-12-21T00:38:58.004Z"
   },
   "parallax-rn.parallax-orca": {
     "repoId": 1499234485,

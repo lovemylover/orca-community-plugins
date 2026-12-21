@@ -2093,6 +2093,12 @@
     "repoId": 1486701734,
     "firstSeen": "2026-12-09T05:20:48.289Z"
   },
+  "applixus-a-s.getasoplan@1.0.0": {
+    "commit": "f4abc08b3fde83822361ec7c49870b3a1f870776",
+    "contentHash": "a758d36c9db8f1635282c17ddbf40cf858d7417da2b6f989d322250f0fed30e0",
+    "repoId": 1504959145,
+    "firstSeen": "2026-12-21T00:38:58.004Z"
+  },
   "appricoder.teamwork-orca@1.0.0": {
     "commit": "202b8eba37bbd1079f9259f5fd9e5c53520c1c44",
     "contentHash": "351ac30412405535eb765a80f4c24136a34034f7960923f6353ac7fd405b7ba0",
@@ -15209,6 +15215,12 @@
     "repoId": 1503915314,
     "firstSeen": "2026-12-20T11:11:36.899Z"
   },
+  "mamertofabian.session-trails@0.1.3": {
+    "commit": "1089293b4e6cd1fa4f20e0e30e285c80960a6515",
+    "contentHash": "7757a79eff5db2587d8f46c3ef4c9f0594857cdbc5a4dc5cd5b96f677d99ea72",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-21T00:38:58.004Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -19708,6 +19720,12 @@
     "contentHash": "c1f866cf937a0a5fede974373a3e00a702e2a29d1d43d60724629e8059029f8c",
     "repoId": 1446103121,
     "firstSeen": "2026-11-17T16:18:00.553Z"
+  },
+  "panlijia1007.nkust-usage@0.2.0": {
+    "commit": "622ca2ddea39ea60d3b292ba8fb7d5c0e08a4b81",
+    "contentHash": "351f35212c25a151569d2cadacb5338d4bd941be4692c047ed042577ef64a56c",
+    "repoId": 1501176363,
+    "firstSeen": "2026-12-21T00:38:58.004Z"
   },
   "parallax-rn.parallax-orca@0.1.0": {
     "commit": "dff7df8ded0600766bb20721ffc9692b9e45650d",
