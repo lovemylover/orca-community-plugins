@@ -15329,6 +15329,12 @@
     "repoId": 1503915314,
     "firstSeen": "2026-12-21T03:19:10.789Z"
   },
+  "mamertofabian.session-trails@0.1.8": {
+    "commit": "8ef412e5b6fb6b69ce86efeb0622407dd0e4f7ab",
+    "contentHash": "e40bc980eb16bfe0a1537ad15ed47b63cd2a0d2601f60b3c3431325efbcbe2aa",
+    "repoId": 1503915314,
+    "firstSeen": "2026-12-21T04:18:53.607Z"
+  },
   "manasbhati24.before-after@1.0.1": {
     "commit": "0cc327af79b874d85791f2f44ca8dc9521505bd1",
     "contentHash": "b1483233d6d9b669c730c2f58a6436b9eef7425c34653ef2f02383d73df8d172",
@@ -20896,6 +20902,12 @@
     "contentHash": "1e1bcbabe39613017da824cb8e423fb6eb265db32fb29d8ca8c84a443157da27",
     "repoId": 1477619710,
     "firstSeen": "2026-12-07T17:16:13.733Z"
+  },
+  "quocnguyenx43.claude-session-outline@0.3.1": {
+    "commit": "017211120c2ec99c037b0078ef2a02800b639d3c",
+    "contentHash": "0e573e9f91eb49848096b2326a6d27a9781864e543564d814493e3a3c76ac0b0",
+    "repoId": 1494740645,
+    "firstSeen": "2026-12-21T04:18:53.607Z"
   },
   "quocnt85.workspace-radar@1.0.0": {
     "commit": "c1527ae098b80cf1d2fe8571762db4df8e1b3a20",
