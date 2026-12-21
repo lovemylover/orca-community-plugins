@@ -455,6 +455,12 @@
     "repoId": 1498732778,
     "firstSeen": "2026-12-21T06:10:07.369Z"
   },
+  "a97652216-oss.regia-beta@1.2.0": {
+    "commit": "6578f1fd3d1687bab15d29597da5d1ec90df77cf",
+    "contentHash": "a635d541eb417f3941068ecf13a5073b85700568017a24094b2add8b58e022f6",
+    "repoId": 1498732778,
+    "firstSeen": "2026-12-21T06:30:31.709Z"
+  },
   "aamonnaig4.activity-monitor@1.0.0": {
     "commit": "0aa7174d882d23a29c0b45b7f9cb1bcacefb94f9",
     "contentHash": "376839067d6b90578025765378b5ad6ce1c93493452836a0fd37737af4d81821",
@@ -14705,6 +14711,12 @@
     "repoId": 1500469926,
     "firstSeen": "2026-12-18T13:08:48.639Z"
   },
+  "lixeo.bots-context-hub@0.8.0": {
+    "commit": "98e52c4472881b3f49cd49bd2a4ca26ec080c563",
+    "contentHash": "e4dfd63b2da834fd2ad366b42280b4936b733e9725cc173bf2c446fecd9201fa",
+    "repoId": 1500469926,
+    "firstSeen": "2026-12-21T06:30:31.709Z"
+  },
   "liyuhan7.phone-mirror@0.1.4": {
     "commit": "9570182d03d8432ebd892f44c4825739418bad71",
     "contentHash": "432eee9e7e1f117b27b8ede5c07ac4e82d9985234accded18fbd80a39f006aa4",
@@ -24221,6 +24233,12 @@
     "repoId": 1492177479,
     "firstSeen": "2026-12-21T02:42:24.895Z"
   },
+  "tayduynguyen.encoding-explorer@1.10.3": {
+    "commit": "36fee4581022e2bc48ad33b2b30b7eef7c818171",
+    "contentHash": "1ac8435d3912de6d1a1eb3d5a1e65147148160cd39290d929248c953e6d4d606",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-21T06:30:31.709Z"
+  },
   "tayduynguyen.encoding-explorer@1.6.0": {
     "commit": "c31be1c3d485e12ab36e15bae56c39e755d13995",
     "contentHash": "bc7124201570f78716924c4b4526029c2cebc778f5a9c631d6609f9bfe26f61d",
@@ -28126,6 +28144,12 @@
     "contentHash": "dd625be26d174e89218f1f34fe587ce6204725eae646a6ebd8ac87c3a0b41860",
     "repoId": 1477330273,
     "firstSeen": "2026-12-12T09:10:04.386Z"
+  },
+  "zrishen.wechat-panel@0.3.0": {
+    "commit": "87a2e0df3e14e0cf03ed92398e84c819816a519c",
+    "contentHash": "7cc33dfe1927f3648a51b01539b383f3befae1159baeaa75f61c6dce9c5549cf",
+    "repoId": 1505182929,
+    "firstSeen": "2026-12-21T06:30:31.709Z"
   },
   "zrishen.weixin-panel@0.1.1": {
     "commit": "5e10adabbd4e3a8217ab9fa8453f2fead4eb7a55",

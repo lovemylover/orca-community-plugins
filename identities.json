@@ -8210,6 +8210,12 @@
     "repository": "zosea231/ai-token-monitor",
     "firstSeen": "2026-12-08T21:09:36.040Z"
   },
+  "zrishen.wechat-panel": {
+    "repoId": 1505182929,
+    "ownerId": 74712334,
+    "repository": "zrishen/orca-wechat-bridge",
+    "firstSeen": "2026-12-21T06:30:31.709Z"
+  },
   "zrishen.weixin-panel": {
     "repoId": 1505182929,
     "ownerId": 74712334,
