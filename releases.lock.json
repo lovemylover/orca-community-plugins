@@ -3467,6 +3467,12 @@
     "repoId": 1487088738,
     "firstSeen": "2026-12-21T11:42:20.244Z"
   },
+  "bjorne1.project-tasks@0.2.1": {
+    "commit": "805f70fceece331573c41aa0c7f77791a6126897",
+    "contentHash": "b65143d594426a6278f42df97ee0c1018321b7127fc9c9d8571a3979e1dad809",
+    "repoId": 1487088738,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
+  },
   "blackfyre.blackfyre-theme@1.0.0": {
     "commit": "ed5eb0765915ff186d9ca940f7a37603dd802d17",
     "contentHash": "bc60df5537d6f5d9d6de3f167e03185cfead95edbb4cd52b34a0c54ff3974632",
@@ -5386,6 +5392,12 @@
     "contentHash": "8a10cfb5e367f938847a5dfa82fb1068ed0f6a35961eab94e289fc49d4a0e3a7",
     "repoId": 1501511666,
     "firstSeen": "2026-12-21T11:15:17.180Z"
+  },
+  "chuccv.agent-map@0.2.5": {
+    "commit": "b30ba13a6ca8a184423935e2873c531bd3b4afd7",
+    "contentHash": "289848398e2ea72520039b0cf80e9859d9301b5aaec6f03cebeaff5f557dd4ef",
+    "repoId": 1501511666,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
   },
   "chuccv.vietnamese@0.1.0": {
     "commit": "fbcbf1b9f0686e36a10e3a9c710c602cb4e6daa6",
@@ -9107,6 +9119,12 @@
     "repoId": 1501704041,
     "firstSeen": "2026-12-20T15:42:36.470Z"
   },
+  "fhat-dev.latex-workshop@0.2.5": {
+    "commit": "ad5ec5b84effb1f24f053f750bb172b43893d0c6",
+    "contentHash": "5e11599b4f1cd5db9f451290c6b00fdbf7224059ceff883140041fa80f52428f",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
+  },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
     "contentHash": "d938b2adfbce0164db0f4b779a97df3ea4b3dcac3ba524758ceb49e6f0ff4fa4",
@@ -10276,6 +10294,12 @@
     "contentHash": "bc36c8c1ee313a58bf0d702c8328aa6c69ef2e94745fc0344f5304e747ea6ab9",
     "repoId": 1506019342,
     "firstSeen": "2026-12-21T19:42:31.273Z"
+  },
+  "guihirsch.bot-blobs@1.2.0": {
+    "commit": "d06f6ab4738262270c4a74f5ac7ef6d02219b98f",
+    "contentHash": "bc1cc06a77379e82e880864637cfb0b460b5b8fa8662c3690da91bc7b531e8d4",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
   },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
@@ -19817,6 +19841,12 @@
     "repoId": 1472732560,
     "firstSeen": "2026-12-21T08:42:14.508Z"
   },
+  "noppu-labs.phpantom@0.8.2": {
+    "commit": "43ebcb66c493d95a800a4052940cbfb35d698953",
+    "contentHash": "e2b841ed3b85a128c37543ed50ae5685259ffa9e79ffe7c3308a6ca741be2f34",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
+  },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
@@ -24166,6 +24196,12 @@
     "contentHash": "95675d030eed2d947798a9f07f97b054399d20ce5381f81dcaa84c00d6dfc7d2",
     "repoId": 1501755178,
     "firstSeen": "2026-12-22T01:43:22.760Z"
+  },
+  "snowloong.wecom-bridge@0.13.0": {
+    "commit": "e58efbe704f013b82db489bdf2309b8c9c198d8e",
+    "contentHash": "f02b2178d49eedad2ef5d35c345e14b7709f8c49fa5a7c51cc91814a71421ced",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-22T02:20:15.312Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
