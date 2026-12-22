@@ -4532,6 +4532,12 @@
     "repository": "leeleelee3264/spyhop-orca",
     "firstSeen": "2026-11-17T05:39:16.536Z"
   },
+  "leesis2198.local-files": {
+    "repoId": 1506442582,
+    "ownerId": 239077463,
+    "repository": "leesis2198/Orca-Local-Files",
+    "firstSeen": "2026-12-22T03:17:22.665Z"
+  },
   "lei0320.workspace-diff": {
     "repoId": 1489751132,
     "ownerId": 192857950,
@@ -6151,6 +6157,12 @@
     "ownerId": 185668253,
     "repository": "Quanghau123/orca-vps-manager",
     "firstSeen": "2026-12-03T16:25:53.773Z"
+  },
+  "quangphat-it.qfa-claude-api-budget": {
+    "repoId": 1506490445,
+    "ownerId": 362646152,
+    "repository": "quangphat-it/orca-claude-api-budget",
+    "firstSeen": "2026-12-22T03:17:22.665Z"
   },
   "quddlr9015.ai-token-ranking": {
     "repoId": 1477619710,
