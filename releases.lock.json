@@ -7601,6 +7601,12 @@
     "repoId": 1459957480,
     "firstSeen": "2026-12-21T02:42:24.895Z"
   },
+  "duegin.ensemble@0.5.31": {
+    "commit": "5e6c43e3575ef31ef0889e62d2b393b0d2e9329e",
+    "contentHash": "a731a2f462885d727125d23c1d580368212b66d1920d706a2f10304f8d1dde04",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-22T01:18:18.126Z"
+  },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
     "contentHash": "1677c17cb6526fe9ad4c2d94b727f10b1c3c45b571894b2ec7508d5c70cf0ee8",
@@ -19979,6 +19985,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-22T01:01:07.478Z"
   },
+  "octavioserpe.pr-review@0.6.0": {
+    "commit": "14ce1c710c7f9942cbc0a631afa491fea36ee85f",
+    "contentHash": "4e580577ed36a5272fe8e5977232b7c7500ca139ed03109dd5bdda8061b08079",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-22T01:18:18.126Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -22276,6 +22288,12 @@
     "contentHash": "84d80734be06bd433e91f1d515682a1462f309d864eab3578c9a0aea7d42705f",
     "repoId": 1505372884,
     "firstSeen": "2026-12-21T11:42:20.244Z"
+  },
+  "robinkit.mihomo-deck@0.1.2": {
+    "commit": "f6963c350c429817a9243d203ccb5345ddde3528",
+    "contentHash": "9360c9d6e420d2783d0fdc1878e30ae4b2ea8de47f0fdaf2ef252c04fa414704",
+    "repoId": 1505372884,
+    "firstSeen": "2026-12-22T01:18:18.126Z"
   },
   "robithyusuf.agent-board@0.2.0": {
     "commit": "2417722331712f9d697de2481f5ead3f8a809a6f",
@@ -28528,6 +28546,12 @@
     "contentHash": "b8848465f212806e8ba0dc7b4a32e7ed51b750009e7c07a74636b42a594198e7",
     "repoId": 1490958748,
     "firstSeen": "2026-12-21T21:42:24.603Z"
+  },
+  "yorinki.daily-calendar@1.0.0": {
+    "commit": "83cce940d000bfa76268fd0f4757f5cd628f4c7e",
+    "contentHash": "bfc1eebd95ae22fb8cbf95fa2c52bceba31c9aeb9cb02261242df440c8a560cc",
+    "repoId": 1506405452,
+    "firstSeen": "2026-12-22T01:18:18.126Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
