@@ -14417,6 +14417,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-21T10:10:45.835Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.38": {
+    "commit": "1cbcefdd1e6f7aa7a5a0ad77845a4efe6a524e2d",
+    "contentHash": "d25d26e9c3b0e7ccc441379f052c033523c1a94e89cde63fa31959c5700cfbce",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-22T00:33:20.465Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.4": {
     "commit": "5ce7088e0b2f7e689b2f0a478420f87b5759e209",
     "contentHash": "2b7fab2819d09cf92ccc99cfdd07da9102abb1d774674fa1c1f396c4b49f0939",
@@ -15173,6 +15179,12 @@
     "repoId": 1501384283,
     "firstSeen": "2026-12-20T04:16:09.090Z"
   },
+  "linhongcun.token-atlas@2.8.1": {
+    "commit": "ec06ca545c377c10cce2ad06e37adc0011948e49",
+    "contentHash": "8172a2360e4d4634558751e31d2c659e69ce7f1007b3d7e100869d4e94767fe3",
+    "repoId": 1501384283,
+    "firstSeen": "2026-12-22T00:33:20.465Z"
+  },
   "linkrjr.buildkite-orca-plugin@1.0.1": {
     "commit": "502c198bfa40a08c8c3e94ea11628acf04a40629",
     "contentHash": "b28a961cb4771e98ce19d25b2e64f83d2820ad4ac887873c357f9001d7a16d4c",
@@ -15370,6 +15382,12 @@
     "contentHash": "3e8f3d3e0fb2e30ac7d922cc44bf6131f336f2cf125c67e4fbb11282139b2d73",
     "repoId": 1448274479,
     "firstSeen": "2026-12-19T23:42:32.770Z"
+  },
+  "llima.craftar@0.4.1": {
+    "commit": "863e8ebc14921293f2d44b3c9f1faf56d4a22593",
+    "contentHash": "72fdc84c694e062a0ef795d284e4566f20173543c62d8beb9067fa75447201c3",
+    "repoId": 1448274479,
+    "firstSeen": "2026-12-22T00:33:20.465Z"
   },
   "lnqdev.material-oceanic@1.0.0": {
     "commit": "909af4bebc33f34be470c29d8a27ceee0b34c21b",
@@ -15874,6 +15892,12 @@
     "contentHash": "62683934ebfeb89136f0d9743878edb90ea314a584d3db93a8ef47b19fb014a4",
     "repoId": 1503727398,
     "firstSeen": "2026-12-21T16:44:16.792Z"
+  },
+  "lyh20073.intelligent-ui@4.8.0": {
+    "commit": "bdd0ba614a5b1a20dbe68c48f47aa8d93f6ce0f2",
+    "contentHash": "f3ead8e30f4cadd1251a016bb6d4e31e184891f08c314084718aaa6aafaeed75",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-22T00:33:20.465Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
@@ -19936,6 +19960,12 @@
     "contentHash": "dfa5fc2c3d78bad864d0b3c04f18d61b02bf93b31a73ed1ccada819fec331c58",
     "repoId": 1504576533,
     "firstSeen": "2026-12-20T23:16:51.738Z"
+  },
+  "octavioserpe.pr-review@0.5.2": {
+    "commit": "333a10100d52c4f16d4b0534d31f08546bd8f845",
+    "contentHash": "7f4b37bb2a9898cd7a8190a589ca2f9a18d65d90f02f4fbeffa23cc13ca9d26f",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-22T00:33:20.465Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
