@@ -12101,6 +12101,12 @@
     "repoId": 1498921712,
     "firstSeen": "2026-12-16T18:16:48.566Z"
   },
+  "imzhizi.wechat-dark@0.1.6": {
+    "commit": "c51574b81d8eab8bd69cb58b791ba15c553c8916",
+    "contentHash": "08efd0880dd87601377b9815e0bbb11ae9559d2d82b75314120cb47722b3498f",
+    "repoId": 1498921712,
+    "firstSeen": "2026-12-22T02:42:54.336Z"
+  },
   "imzhizi.wechat-terminal@0.1.1": {
     "commit": "6227fd021db1d80c11c2103facf4138f03918ea7",
     "contentHash": "acdbf9fe5cc7773f2ff38cde4ecc362aece29c5870fee2ecb267f5e473e96304",
@@ -16684,6 +16690,12 @@
     "contentHash": "0c46595bda2078aa86e1376672552172c4919513933d2ac10c07cd1ac769cc8f",
     "repoId": 1486323744,
     "firstSeen": "2026-12-17T09:20:10.463Z"
+  },
+  "matrix7095.owlgate@5.0.0": {
+    "commit": "77d18eb5461088eb3947f283cb6aa1fe2af71b6d",
+    "contentHash": "10251ebc4d550034d7ed4da9399d434c96af7692cfa3274b5266f32f873c16b2",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-22T02:42:54.336Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -26896,6 +26908,12 @@
     "contentHash": "d19971198198019d962edaebb20a6772d210e6b22ef383d677befc0a4011d8c1",
     "repoId": 1490513897,
     "firstSeen": "2026-12-10T22:43:42.580Z"
+  },
+  "web-steel.plantuml@0.2.0": {
+    "commit": "f0f489c6cf44559193acb7799ca87b840f1c55ec",
+    "contentHash": "9313707f192836c8af7d9bfb8a046daa83a6902c45b38d331c2326729ce05fef",
+    "repoId": 1506461071,
+    "firstSeen": "2026-12-22T02:42:54.336Z"
   },
   "web-tree.runspore@0.2.0": {
     "commit": "c8656a7a98df681a1f1123a7b43a2220904d87d6",

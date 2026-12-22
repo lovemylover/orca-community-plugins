@@ -7856,6 +7856,12 @@
     "repository": "web-monster/stream-deck-control-for-orca",
     "firstSeen": "2026-12-10T00:08:22.709Z"
   },
+  "web-steel.plantuml": {
+    "repoId": 1506461071,
+    "ownerId": 20759739,
+    "repository": "web-steel/plantuml-for-orca",
+    "firstSeen": "2026-12-22T02:42:54.336Z"
+  },
   "web-tree.runspore": {
     "repoId": 1459371335,
     "ownerId": 4123740,
