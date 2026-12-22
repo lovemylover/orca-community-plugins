@@ -11201,6 +11201,12 @@
     "repoId": 1500515419,
     "firstSeen": "2026-12-17T12:09:27.168Z"
   },
+  "humanbydefinition.orcade@1.0.0": {
+    "commit": "4905272ac544a7c5b9fcc9a2f269e8eff4b87c5a",
+    "contentHash": "d9ffd6122519317e2a63f27d2f77487e4e33dea6059aae6e18b2ba8872fb06a0",
+    "repoId": 1506421205,
+    "firstSeen": "2026-12-22T01:43:22.760Z"
+  },
   "husrevkorpe.turkce@1.1.3": {
     "commit": "84be64e4398fd73bbe5cd0bad045014f1a6f96dc",
     "contentHash": "bdfd26f8ee7e07f233b75e2f8bccd8951c38fd76042ece8b96b3f8a8f4b4fd30",
@@ -15527,6 +15533,12 @@
     "repoId": 1503406539,
     "firstSeen": "2026-12-21T03:07:57.870Z"
   },
+  "lotiger.lotiger-wecom@0.6.47": {
+    "commit": "fa7290459f526f51339b3fa87760151e70c649cf",
+    "contentHash": "0f31ab9af5790d78dcf85cda360c9862571656eccf50fbb19404a53fb71fc38e",
+    "repoId": 1503406539,
+    "firstSeen": "2026-12-22T01:43:22.760Z"
+  },
   "lucas-caribe.agent-kanban@0.10.0": {
     "commit": "57107fcf571a69ec2e1da4be2e21cf9429cd38e4",
     "contentHash": "e759a3b9857aa13968c53833338908f6850393b4381f59f400a4f0002a35dfdf",
@@ -16492,6 +16504,12 @@
     "contentHash": "e9ff3445a90413d3193481c263519282fb058ef503618503e6313e238a630635",
     "repoId": 1486323744,
     "firstSeen": "2026-12-21T11:15:17.180Z"
+  },
+  "matrix7095.owlgate@4.13.1": {
+    "commit": "0587b40ec1bbbda27fc84aaefdc1f060674f5d3d",
+    "contentHash": "8bca1c2bd57d1c5e92dc85b93c5227bb21bbc50cda4620621b2fbb9bd258d234",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-22T01:43:22.760Z"
   },
   "matrix7095.owlgate@4.2.0": {
     "commit": "460c6a0494ac0cbd31e36cd89cb1864f00b1f9ed",
@@ -24142,6 +24160,12 @@
     "contentHash": "1d6e5b60c62da2b2d1df6fff36a40597294edd1b007f2a90795a03fdd3059e60",
     "repoId": 1487824144,
     "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
+  "snowloong.wecom-bridge@0.12.0": {
+    "commit": "28e76fdc2ab0807a9b7002d8b4c6fbb447709eaf",
+    "contentHash": "95675d030eed2d947798a9f07f97b054399d20ce5381f81dcaa84c00d6dfc7d2",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-22T01:43:22.760Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",

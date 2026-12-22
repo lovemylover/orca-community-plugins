@@ -3428,6 +3428,12 @@
     "repository": "huhyoujung/agent-eta",
     "firstSeen": "2026-12-17T11:11:06.178Z"
   },
+  "humanbydefinition.orcade": {
+    "repoId": 1506421205,
+    "ownerId": 59119064,
+    "repository": "humanbydefinition/orcade",
+    "firstSeen": "2026-12-22T01:43:22.760Z"
+  },
   "husrevkorpe.turkce": {
     "repoId": 1472833723,
     "ownerId": 142094173,
@@ -6943,6 +6949,12 @@
     "ownerId": 94038215,
     "repository": "slowlyo/orca-plugin-codebuddy-usage",
     "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
+  "snowloong.wecom-bridge": {
+    "repoId": 1501755178,
+    "ownerId": 22451104,
+    "repository": "snowloong/orca-wecom-plugin",
+    "firstSeen": "2026-12-22T01:43:22.760Z"
   },
   "sofiacnm.inside-the-black-box": {
     "repoId": 1452855004,
