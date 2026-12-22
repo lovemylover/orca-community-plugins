@@ -15203,6 +15203,12 @@
     "repoId": 1502329009,
     "firstSeen": "2026-12-18T21:19:36.134Z"
   },
+  "lisandropuzzolo.dev-progress@0.3.0": {
+    "commit": "b2b39366a75ad55fcb7b7cb540a52f129a99b6a7",
+    "contentHash": "2f77c8460e0a4160310133f19ac8d14b540b9938468a2444648e93035e0ceef2",
+    "repoId": 1502329009,
+    "firstSeen": "2026-12-22T01:01:07.478Z"
+  },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
     "contentHash": "3ca9814fd16bbb840b07ca3975a74e39ddd92935ccb72f9f911a039b5ccec6d9",
@@ -19966,6 +19972,12 @@
     "contentHash": "7f4b37bb2a9898cd7a8190a589ca2f9a18d65d90f02f4fbeffa23cc13ca9d26f",
     "repoId": 1504576533,
     "firstSeen": "2026-12-22T00:33:20.465Z"
+  },
+  "octavioserpe.pr-review@0.5.5": {
+    "commit": "8412055a31f5d207c1ba841c497c4dea81c4c20a",
+    "contentHash": "a4c988087e71daf880d886bca4e1fb5cfb1b6eeae7b5353b88e94c0e8da3aa3f",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-22T01:01:07.478Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
